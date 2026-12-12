@@ -19,9 +19,10 @@
         "label": "Test BirdLife Schweiz",
         "url": "https://www.birdlife.ch/"
       }
-    ]
+    ],
+    "visualization": null
   },
-   {
+  {
     "id": "turdidae",
     "name": {
       "de": "Drosseln (Turdidae)",
@@ -41,7 +42,8 @@
         "label": "Test BirdLife Schweiz",
         "url": "https://www.birdlife.ch/"
       }
-    ]
+    ],
+    "visualization": null
   },
   {
     "id": "incertae sedis",
@@ -52,7 +54,7 @@
     },
     "extinction_date": null,
     "panel": {
-    "description": "<p>Incertae sedis ist ein lateinischer Ausdruck aus der biologischen Systematik und bedeutet wörtlich «unsicherer Sitz» beziehungsweise «unsichere Stellung». Der Begriff wird verwendet, wenn die genaue systematische Einordnung eines Organismus oder einer taxonomischen Gruppe innerhalb eines Stammbaums nicht eindeutig geklärt ist.</p><p>Ein Taxon wird als incertae sedis bezeichnet, wenn zwar bekannt ist, dass es zu einer übergeordneten Gruppe gehört, seine nähere Verwandtschaft innerhalb dieser Gruppe jedoch nicht zuverlässig bestimmt werden kann. Gründe dafür können unvollständiges Fossilmaterial, das Fehlen diagnostischer Merkmale, widersprüchliche anatomische Befunde oder noch unzureichende molekulargenetische Daten sein.</p><p>Die Bezeichnung stellt keine eigene taxonomische Rangstufe dar. Sie dient vielmehr als vorläufiger Hinweis auf eine unsichere phylogenetische Position. Neue Fossilfunde, detailliertere anatomische Untersuchungen oder genetische Analysen können später dazu führen, dass ein als incertae sedis geführtes Taxon einer bestimmten Familie, Unterfamilie oder einer anderen Verwandtschaftsgruppe zugeordnet wird.</p>"
+      "description": "<p>Incertae sedis ist ein lateinischer Ausdruck aus der biologischen Systematik und bedeutet wörtlich «unsicherer Sitz» beziehungsweise «unsichere Stellung». Der Begriff wird verwendet, wenn die genaue systematische Einordnung eines Organismus oder einer taxonomischen Gruppe innerhalb eines Stammbaums nicht eindeutig geklärt ist.</p><p>Ein Taxon wird als incertae sedis bezeichnet, wenn zwar bekannt ist, dass es zu einer übergeordneten Gruppe gehört, seine nähere Verwandtschaft innerhalb dieser Gruppe jedoch nicht zuverlässig bestimmt werden kann. Gründe dafür können unvollständiges Fossilmaterial, das Fehlen diagnostischer Merkmale, widersprüchliche anatomische Befunde oder noch unzureichende molekulargenetische Daten sein.</p><p>Die Bezeichnung stellt keine eigene taxonomische Rangstufe dar. Sie dient vielmehr als vorläufiger Hinweis auf eine unsichere phylogenetische Position. Neue Fossilfunde, detailliertere anatomische Untersuchungen oder genetische Analysen können später dazu führen, dass ein als incertae sedis geführtes Taxon einer bestimmten Familie, Unterfamilie oder einer anderen Verwandtschaftsgruppe zugeordnet wird.</p>"
     },
     "references": [
       {
@@ -63,7 +65,8 @@
         "label": "Test BirdLife Schweiz",
         "url": "https://www.birdlife.ch/"
       }
-    ]
+    ],
+    "visualization": null
   },
   {
     "id": "procellariidae",
@@ -85,7 +88,8 @@
         "label": "Test BirdLife Schweiz",
         "url": "https://www.birdlife.ch/"
       }
-    ]
+    ],
+    "visualization": null
   },
   {
     "id": "threskiornithidae",
@@ -107,7 +111,8 @@
         "label": "Test BirdLife Schweiz",
         "url": "https://www.birdlife.ch/"
       }
-    ]
+    ],
+    "visualization": null
   },
   {
     "id": "anserinae",
@@ -129,7 +134,8 @@
         "label": "Test BirdLife Schweiz",
         "url": "https://www.birdlife.ch/"
       }
-    ]
+    ],
+    "visualization": null
   },
   {
     "id": "buteoninae",
@@ -151,7 +157,8 @@
         "label": "Test BirdLife Schweiz",
         "url": "https://www.birdlife.ch/"
       }
-    ]
+    ],
+    "visualization": null
   },
   {
     "id": "rallidae",
@@ -173,7 +180,8 @@
         "label": "Test BirdLife Schweiz",
         "url": "https://www.birdlife.ch/"
       }
-    ]
+    ],
+    "visualization": null
   },
   {
     "id": "strigidae",
@@ -195,7 +203,8 @@
         "label": "Test BirdLife Schweiz",
         "url": "https://www.birdlife.ch/"
       }
-    ]
+    ],
+    "visualization": null
   },
   {
     "id": "corvidae",
@@ -217,7 +226,8 @@
         "label": "Test BirdLife Schweiz",
         "url": "https://www.birdlife.ch/"
       }
-    ]
+    ],
+    "visualization": null
   },
   {
     "id": "fringillidae",
@@ -239,7 +249,8 @@
         "label": "Test BirdLife Schweiz",
         "url": "https://www.birdlife.ch/"
       }
-    ]
+    ],
+    "visualization": null
   },
   {
     "id": "accipitridae",
@@ -261,7 +272,8 @@
         "label": "Test BirdLife Schweiz",
         "url": "https://www.birdlife.ch/"
       }
-    ]
+    ],
+    "visualization": null
   },
   {
     "id": "thambetochenini",
@@ -283,7 +295,8 @@
         "label": "Test BirdLife Schweiz",
         "url": "https://www.birdlife.ch/"
       }
-    ]
+    ],
+    "visualization": null
   },
   {
     "id": "alcidae",
@@ -305,7 +318,8 @@
         "label": "Test BirdLife Schweiz",
         "url": "https://www.birdlife.ch/"
       }
-    ]
+    ],
+    "visualization": null
   },
   {
     "id": "mohoidae",
@@ -322,23 +336,27 @@
       {
         "label": "Zhao, M., Kimball, R. T. & Braun, E. L. (2026): The Phylogenetic Position of the Extinct Hawaiian Honeyeaters: Overcoming the Limitations of Historical DNA. Zoologica Scripta 55(3): 405–419. DOI: 10.1111/zsc.70047.",
         "url": "https://onlinelibrary.wiley.com/doi/10.1111/zsc.70047"
-          },
+      },
       {
         "label": "James, H. F. & Olson, S. L. (1991). Descriptions of Thirty-Two New Species of Birds from the Hawaiian Islands: Part II. Passeriformes. Ornithological Monographs, 46, 1–88.",
         "url": "https://www.researchgate.net/publication/242013278_Descriptions_of_Thirty-Two_New_Species_of_Birds_from_the_Hawaiian_Islands_Part_II_Passeriformes"
-          },
+      },
       {
         "label": "Lerner, H. R. L., Meyer, M., James, H. F., Hofreiter, M. & Fleischer, R. C. (2011): Multilocus Resolution of Phylogeny and Timescale in the Extant Adaptive Radiation of Hawaiian Honeycreepers. Current Biology 21(21): 1838–1844. DOI: 10.1016/j.cub.2011.09.039.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/22018543/"
-          },
+      },
       {
         "label": "U.S. Geological Survey (USGS): The Long Trail of the Hawaiian Hotspot.",
         "url": "https://pubs.usgs.gov/gip/dynamic/Hawaiian.html"
-          },
+      },
       {
         "label": "U.S. Fish and Wildlife Service (2006): Revised Recovery Plan for Hawaiian Forest Birds.",
         "url": "https://ecos.fws.gov/docs/recovery_plan/HI%20Forest%20Bird%20Rec%20Plan%202006.pdf"
       }
-    ]
+    ],
+    "visualization": {
+      "type": "phylogram",
+      "data": "phylograms/families/mohoidae.json"
+    }
   }
 ]
