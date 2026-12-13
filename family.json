@@ -20,7 +20,10 @@
         "url": "https://www.birdlife.ch/"
       }
     ],
-    "visualization": null
+   "visualization": {
+      "type": "phylogram",
+      "data": "phylograms/families/drepanidini.json"
+    }
   },
   {
     "id": "turdidae",
