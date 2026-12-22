@@ -7918,8 +7918,8 @@
     },
     "range_popups": {
       "range_native": {
-        "title": "Historisches Verbreitungsgebiet",
-        "text": "Beschreibung …"
+        "title": "Mögliches ursprüngliches Verbreitungsgebiet",
+        "text": "Das eingezeichnete Gebiet wurde anhand historischer Berichte rekonstruiert, welche die Dunkle Hawaiiralle auf der feuchten, windzugewandten Seite (Luvseite) der Insel Hawaii dokumentieren."
       },
       "breeding_native": null,
       "range_hypothetical": null,
@@ -7996,8 +7996,8 @@
     },
     "range_popups": {
       "range_native": {
-        "title": "Historisches Verbreitungsgebiet",
-        "text": "Beschreibung …"
+        "title": "Mögliches ursprüngliches Verbreitungsgebiet",
+        "text": "Rekonstruiert anhand archäologischer und paläontologischer Funde der Hellen Hawaiiralle auf der windabgewandten Seite (Leeseite) der Insel Hawaii."
       },
       "breeding_native": null,
       "range_hypothetical": null,
