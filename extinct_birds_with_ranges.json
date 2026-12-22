@@ -6657,8 +6657,8 @@
     },
     "range_popups": {
       "range_native": {
-        "title": "Historisches Verbreitungsgebiet",
-        "text": "Beschreibung …"
+        "title": "Historisch bekanntes Verbreitungsgebiet",
+        "text": "Rekonstruiert anhand weniger historischer Beobachtungen in den feuchten Wäldern entlang des Wailuku River oberhalb von Hilo. Die ursprüngliche Ausdehnung des Verbreitungsgebiets ist nicht bekannt."
       },
       "breeding_native": null,
       "range_hypothetical": null,
