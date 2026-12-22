@@ -13954,8 +13954,8 @@
     },
     "range_popups": {
       "range_native": {
-        "title": "Historisches Verbreitungsgebiet",
-        "text": "Beschreibung …"
+        "title": "Mögliches ursprüngliches Verbreitungsgebiet",
+        "text": "Geschätzt anhand weniger dokumentierter Beobachtungen und gesammelter Exemplare."
       },
       "breeding_native": null,
       "range_hypothetical": null,
