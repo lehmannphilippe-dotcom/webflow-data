@@ -1,0 +1,22 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "place": "Letzter historischer Nachweis",
+        "description": "Am Awini-Flusssystem im Kohala-Gebirge wurde im Februar 1892 das letzte bekannte Exemplar gesammelt.",
+        "references": [
+          "Olson, S. L. (2012). History, Structure, Evolution, Behavior, Distribution, and Ecology of the Extinct Hawaiian Genus Ciridops (Fringillidae, Carduelini, Drepanidini). The Wilson Journal of Ornithology, 124(4), 651–674. https://doi.org/10.1676/1559-4491-124.4.651"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.71362,
+          20.171711
+        ]
+      }
+    }
+  ]
+}
