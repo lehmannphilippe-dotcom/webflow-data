@@ -4591,13 +4591,13 @@
       "range_hypothetical": null,
       "passage": null,
       "breeding_spots": null,
-      "find_spots": null,
+      "find_spots": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/ciridops_anna_find_spots.geojson",
       "last_observation": null
     },
     "range_popups": {
       "range_native": {
-        "title": "Historisches Verbreitungsgebiet",
-        "text": "Beschreibung …"
+        "title": "Mögliches ursprüngliches Verbreitungsgebiet",
+        "text": "Vereinfachte, hypothetische Darstellung der Verbreitung dichter Bestände einheimischer Pritchardia-Palmen vor der menschlichen Besiedlung Hawaiis. Von den einst ausgedehnten palmenreichen Wäldern sind heute vielerorts nur noch vereinzelte Restbestände erhalten."
       },
       "breeding_native": null,
       "range_hypothetical": null,
