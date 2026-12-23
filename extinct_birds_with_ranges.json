@@ -19037,8 +19037,8 @@
     },
     "range_popups": {
       "range_native": {
-        "title": "Historisches Verbreitungsgebiet",
-        "text": "Beschreibung …"
+        "title": "Mögliches historisches Verbreitungsgebiet",
+        "text": "Vereinfachte Darstellung des möglichen Verbreitungsgebiets in feuchten und trockenen Wäldern sowie Buschlandschaften am Sattel zwischen Mauna Kea und Mauna Loa sowie Gebiete zwischen Volcano und Hilo. Die tatsächliche Verbreitung ist weitgehend unbekannt."
       },
       "breeding_native": null,
       "range_hypothetical": null,
