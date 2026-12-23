@@ -7053,7 +7053,7 @@
       "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Rhoda%C2%ADcanthis-hawaii-hypo.geojson",
       "passage": null,
       "breeding_spots": null,
-      "find_spots": null,
+      "find_spots": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/rhodacanthis_flaviceps_find_spots.geojson",
       "last_observation": null
     },
     "range_popups": {
@@ -13668,7 +13668,7 @@
       "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Rhoda%C2%ADcanthis-hawaii-hypo.geojson",
       "passage": null,
       "breeding_spots": null,
-      "find_spots": null,
+      "find_spots": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/rhodacanthis_palmeri_find_spots.geojson",
       "last_observation": null
     },
     "range_popups": {
