@@ -1,5 +1,6 @@
-{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"id":8120,"shape":"Polygon"},"geometry":{"type":"Polygon",
- "coordinates": [
+{
+  "type": "Polygon",
+  "coordinates": [
     [
       [-155.575867, 19.715926],
       [-155.575519, 19.713874],
