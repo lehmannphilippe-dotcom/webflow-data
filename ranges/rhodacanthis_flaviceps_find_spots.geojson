@@ -1,0 +1,25 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Historische Nachweise",
+        "place": "Puʻulehua Ranch, North Kona (Hawaiʻi)",
+        "description": "Alle acht bekannten Museumsexemplare des Kleinen Koa-Finken stammen aus der Umgebung von Puʻulehua und wurden 1891 gesammelt.",
+        "references": [
+          "Olson 1999",
+          "James & Price 2008, Abb. 2",
+          "Pyle & Pyle 2017"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.81,
+          19.57
+        ]
+      }
+    }
+  ]
+}

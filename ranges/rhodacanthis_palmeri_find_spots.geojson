@@ -1,0 +1,85 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Historische Nachweise",
+        "place": "Puʻulehua Ranch, North Kona (Hawaiʻi)",
+        "description": "Der Grosse Koa-Fink wurde neben seinem gemeinsamen Vorkommen mit dem Kleinen Koa-Finken auch in anderen Regionen der Insel dokumentiert. Die genaue geografische Lage einzelner historischer Nachweise ist jedoch nur annähernd bekannt.",
+        "references": [
+          "Olson 1999",
+          "James & Price 2008, Abb. 2",
+          "Pyle & Pyle 2017"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.81,
+          19.57
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Historische Nachweise",
+        "place": "Hōnaunau / Kaʻohe Ranch, South Kona (Hawaiʻi)",
+        "description": "Der Grosse Koa-Fink wurde neben seinem gemeinsamen Vorkommen mit dem Kleinen Koa-Finken auch in anderen Regionen der Insel dokumentiert. Die genaue geografische Lage einzelner historischer Nachweise ist jedoch nur annähernd bekannt.",
+        "references": [
+          "Olson 1999",
+          "James & Price 2008, Abb. 2",
+          "Pyle & Pyle 2017"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.75,
+          19.39
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Historische Nachweise",
+        "place": "Puʻu ʻŌʻō Ranch, Mauna Kea (Hawaiʻi)",
+        "description": "Der Grosse Koa-Fink wurde neben seinem gemeinsamen Vorkommen mit dem Kleinen Koa-Finken auch in anderen Regionen der Insel dokumentiert. Die genaue geografische Lage einzelner historischer Nachweise ist jedoch nur annähernd bekannt.",
+        "references": [
+          "Olson 1999",
+          "James & Price 2008, Abb. 2",
+          "Pyle & Pyle 2017"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.39,
+          19.73
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Historische Nachweise",
+        "place": "Mauna Loa, oberhalb des Kīlauea (Hawaiʻi)",
+        "description": "Der Grosse Koa-Fink wurde neben seinem gemeinsamen Vorkommen mit dem Kleinen Koa-Finken auch in anderen Regionen der Insel dokumentiert. Die genaue geografische Lage einzelner historischer Nachweise ist jedoch nur annähernd bekannt.",
+        "references": [
+          "Olson 1999",
+          "James & Price 2008, Abb. 2",
+          "Pyle & Pyle 2017"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.32,
+          19.48
+        ]
+      }
+    }
+  ]
+}
