@@ -6989,13 +6989,13 @@
     },
     "range_popups": {
       "range_native": {
-        "title": "Historisches Verbreitungsgebiet",
-        "text": "Beschreibung …"
+        "title": "Letzte bekannte Verbreitungsgebiete",
+        "text": "Die letzten Rückzugsgebiete der Art lagen auf Kauai und Hawaii in mässig feuchten bis feuchten ʻŌhiʻa-Wäldern zwischen 900 und 1’500 m Höhe. Die Darstellung ist eine vereinfachte Annäherung."
       },
       "breeding_native": null,
       "range_hypothetical": {
-        "title": "Vermutetes Verbreitungsgebiet",
-        "text": "Beschreibung …"
+        "title": "Mögliches ursprüngliches Verbreitungsgebiet",
+        "text": "Der Gelbkopf-Kleidervogel bewohnte vermutlich unterschiedliche Waldhabitate und unternahm saisonale Höhenwanderungen. Wahrscheinlich war er einst mit mehreren Unterarten auf den grösseren hawaiischen Hauptinseln verbreitet."
       },
       "passage": null
     }
