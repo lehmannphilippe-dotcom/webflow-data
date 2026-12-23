@@ -7057,9 +7057,15 @@
       "last_observation": null
     },
     "range_popups": {
-      "range_native": null,
+       "range_native": {
+        "title": "Mögliches ursprüngliches Verbreitungsgebiet",
+        "text": "Hypothetische Rekonstruktion auf Grundlage des vereinfachten, modellierten Verbreitungsgebiets dichter Koa-Akazienwälder vor der menschlichen Besiedlung."
+      },
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": {
+        "title": "Letzte weitgehend unberührte Koa-Akazienwälder",
+        "text": "Annähernde, vereinfachte Darstellung der Waldgebiete, die weder durch Holzschlag noch durch landwirtschaftliche Nutzung polynesischer oder europäischer Siedler wesentlich verändert wurden."
+      },
       "passage": null
     }
   },
