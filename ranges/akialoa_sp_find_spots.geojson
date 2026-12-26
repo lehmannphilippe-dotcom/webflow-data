@@ -1,0 +1,25 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "place": "Fossile Fundstelle Umiʻi Manu Cave (Puʻu Waʻawaʻa)",
+        "description": "In einer Lavaröhre am Nordhang des Hualālai wurden 1992 auf rund 1’400–1’460 m Höhe vier subfossile Teilskelette der Riesen-Akialoa entdeckt. Vermutlich bewohnte sie ähnliche Waldlebensräume wie andere Arten der Gattung *Akialoa*. Ihr ursprünglicher Lebensraum und ihre Verbreitung sind jedoch weitgehend unbekannt.",
+        "references": [
+          "Giffin 2003",
+          "James & Olson 2003",
+          "James 2004",
+          "Giffin 2021"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.82,
+          19.73
+        ]
+      }
+    }
+  ]
+}
