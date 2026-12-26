@@ -4,8 +4,8 @@
     {
       "type": "Feature",
       "properties": {
-        "title": "Henahena lava-tube complex, Puʻu Waʻawaʻa (Hawaiʻi Island)",
-        "description": "In den Lavaröhren des Henahena-Gebiets innerhalb von Puʻu Waʻawaʻa wurden subfossile Knochen mehrerer flugunfähiger Rallen entdeckt. Grössenvergleiche unterscheiden dort eine grosse, eine mittelgrosse und eine sehr kleine Form. Die kleinste Form wird in den Fundlisten ausdrücklich als unbeschriebene «tiny Hawaiian rail» (Porzana sp.) geführt und gilt als bereits in prähistorischer Zeit ausgestorben. Da die publizierten Berichte die Knochen keiner öffentlich bezeichneten Einzelhöhle eindeutig zuordnen und das Gebiet mehr als 100 Höhleneingänge umfasst, bezeichnet die Koordinate einen repräsentativen Mittelpunkt des Henahena-Lavaröhrenkomplexes und keinen exakten Höhleneingang."
+        "title": "Fossiles Fundgebiet Henahena (Puʻu Waʻawaʻa)",
+        "description": "In den Lavaröhren von Henahena wurden subfossile Knochen mehrerer flugunfähiger Rallen entdeckt, darunter Überreste der bislang wissenschaftlich unbeschriebenen Kleinen Hawaiiralle. Vermutlich bewohnte sie trockene bis mesische Busch- und Waldlandschaften mit dichter Bodenvegetation. Die genaue Fundstelle innerhalb des Höhlenkomplexes ist nicht bekannt."
       },
       "geometry": {
         "type": "Point",
