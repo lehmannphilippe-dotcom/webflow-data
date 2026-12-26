@@ -1271,7 +1271,7 @@
       "range_hypothetical": null,
       "passage": null,
       "breeding_spots": null,
-      "find_spots": null,
+      "find_spots": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/akialoa_sp_find_spots.geojson",
       "last_observation": null
     },
     "range_popups": {
