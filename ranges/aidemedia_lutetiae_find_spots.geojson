@@ -1,0 +1,78 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Moʻomomi-Dünen",
+        "description": "Ein zwischen 1972 und 1974 entdeckter Unterkiefer bildete 1991 die Grundlage der Erstbeschreibung. Die Funde auf Molokaʻi und Maui lassen auf eine weitere Verbreitung innerhalb des ehemaligen Inselkomplexes Maui Nui schliessen.",
+        "references": [
+          "James & Olson (1991), Descriptions of thirty-two new species of birds from the Hawaiian Islands: Part II. Passeriformes, Ornithological Monographs 46, S. 71; https://repository.si.edu/server/api/core/bitstreams/2bea04f0-b7db-46d9-aa8c-814779759228/content#page=74",
+          "Olson & James (1982), Prodromus of the fossil avifauna of the Hawaiian Islands, S. 16 (Abb. 3) und 19; https://repository.si.edu/handle/10088/5224",
+          "Position von Site 10 annähernd aus Abb. 3 rekonstruiert, Bezugspunkt Kaiehu Point gemäss Hawaiʻi DLNR, 2017: https://dlnr.hawaii.gov/wp-content/uploads/2018/04/F-2.pdf#page=21"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.1616,
+          21.1992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Puʻu Naio Cave",
+        "description": "In einer Lavaröhre auf 305 m Höhe wurden subfossile Teile eines Ober- und Unterkiefers gefunden.",
+        "references": [
+          "James & Olson (1991), Descriptions of thirty-two new species of birds from the Hawaiian Islands: Part II. Passeriformes, Ornithological Monographs 46, S. 71; https://repository.si.edu/server/api/core/bitstreams/2bea04f0-b7db-46d9-aa8c-814779759228/content#page=74",
+          "Olson & James (1991), Ornithological Monographs 45, S. 15 (Fundstellenbeschreibung und Koordinaten); https://repository.si.edu/handle/10088/1745"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.4,
+          20.61667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Lua Lepo",
+        "description": "In einer Lavaröhre auf 808 m Höhe wurde ein subfossiler Oberkiefer entdeckt.",
+        "references": [
+          "James & Olson (1991), Descriptions of thirty-two new species of birds from the Hawaiian Islands: Part II. Passeriformes, Ornithological Monographs 46, S. 71; https://repository.si.edu/server/api/core/bitstreams/2bea04f0-b7db-46d9-aa8c-814779759228/content#page=74",
+          "Olson & James (1991), Ornithological Monographs 45, S. 15–16 (Fundstellenbeschreibung und Koordinaten); https://repository.si.edu/handle/10088/1745"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.33333,
+          20.63333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Puʻu Makua Cave",
+        "description": "Die Lavaröhre auf 1’463 m Höhe ist als weitere fossile Fundstelle belegt. Aus den Fundorten lässt sich der ursprüngliche Lebensraum der Art jedoch nicht sicher ableiten.",
+        "references": [
+          "James & Olson (1991), Descriptions of thirty-two new species of birds from the Hawaiian Islands: Part II. Passeriformes, Ornithological Monographs 46, S. 71; https://repository.si.edu/server/api/core/bitstreams/2bea04f0-b7db-46d9-aa8c-814779759228/content#page=74",
+          "Olson & James (1991), Ornithological Monographs 45, S. 16 (Fundstellenbeschreibung und Koordinaten); https://repository.si.edu/handle/10088/1745"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.35,
+          20.66667
+        ]
+      }
+    }
+  ]
+}
