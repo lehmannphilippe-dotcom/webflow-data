@@ -1,0 +1,41 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Owl Cave bei Puʻu Makua",
+        "description": "1986 wurde in einer Lavaröhre auf 1’402 m Höhe ein nahezu vollständiges Skelett entdeckt, das 1991 als Grundlage der wissenschaftlichen Erstbeschreibung diente.",
+        "references": [
+          "Olson & James (1991), Ornithological Monographs 45, S. 16, 80–81; https://repository.si.edu/handle/10088/1745"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.35,
+          20.66667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Puʻu Naio Cave",
+        "description": "In einer Lavaröhre auf 305 m Höhe wurden subfossile Knochen der Art gefunden. Vermutlich diente die Höhle als Ruheplatz, wie Überreste zahlreicher kleiner Beutevögel nahelegen.",
+        "references": [
+          "Olson & James (1991), Ornithological Monographs 45, S. 15, 81; https://repository.si.edu/handle/10088/1745",
+          "James et al. (1987), Radiocarbon dates on bones of extinct birds from Hawaii; https://doi.org/10.1073/pnas.84.8.2350",
+          "James & Olson (1991), Ornithological Monographs 46, S. 7–8"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.4,
+          20.61667
+        ]
+      }
+    }
+  ]
+}
