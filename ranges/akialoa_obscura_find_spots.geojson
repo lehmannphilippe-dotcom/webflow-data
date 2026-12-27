@@ -4,8 +4,8 @@
     {
       "type": "Feature",
       "properties": {
-        "place": "Letzter gesicherter Nachweis – ʻUmikoa (Hāmākua)",
-        "description": "Im September 1903 wurden bei ʻUmikoa im Bezirk Hāmākua die letzten wissenschaftlich gesicherten Exemplare des Hawaii-Akialoa gesammelt. Die genaue Lage der historischen Sammelstelle ist nicht bekannt; der Kartenpunkt markiert die ungefähre Lage von ʻUmikoa.",
+        "title": "Letzter gesicherter Nachweis – ʻUmikoa (Hāmākua)",
+        "description": "Im September 1903 wurden bei ʻUmikoa im Bezirk Hāmākua die letzten wissenschaftlich gesicherten Exemplare des Hawaii-Akialoa gesammelt.",
         "references": [
           "Pyle & Pyle (2017), The Birds of the Hawaiian Islands: Lesser ʻAkialoa. https://hbs.bishopmuseum.org/birds/rlp-monograph/pdfs/08-DREP/LEAK.pdf",
           "Blacow (1900–1903), Bee keeping activities and field catalog of birds collected in Hawaii. https://doi.org/10.5962/bhl.title.144743",
@@ -23,7 +23,7 @@
     {
       "type": "Feature",
       "properties": {
-        "place": "Letzte unbestätigte Meldung – Keanakolu (Mauna Kea)",
+        "title": "Letzte unbestätigte Meldung – Keanakolu (Mauna Kea)",
         "description": "1940 wurde am Osthang des Mauna Kea ein möglicher Nachweis des Hawaii-Akialoa gemeldet. Als mutmassliches Gebiet wird Keanakolu genannt. Die Beobachtung konnte nicht bestätigt werden und die genaue Lage ist unbekannt.",
         "references": [
           "Pyle & Pyle (2017), The Birds of the Hawaiian Islands: Lesser ʻAkialoa. https://hbs.bishopmuseum.org/birds/rlp-monograph/pdfs/08-DREP/LEAK.pdf",
