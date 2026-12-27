@@ -11541,18 +11541,24 @@
       "genus_key": "loxops"
     },
     "ranges": {
-      "range_native": null,
+      "range_native": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Loxops-ochra%C2%ADceus_native.geojson",
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Loxops-ochra%C2%ADceus_hypo.geojson",
       "passage": null,
       "breeding_spots": null,
       "find_spots": null,
       "last_observation": null
     },
     "range_popups": {
-      "range_native": null,
+      "range_native":  {
+        "title": "Title",
+        "text": "Description"
+      },
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": {
+        "title": "Title",
+        "text": "Description"
+      },
       "passage": null
     }
   },
@@ -11608,7 +11614,7 @@
       "genus_key": "hemignathus"
     },
     "ranges": {
-      "range_native": null,
+      "range_native": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Hemi%C2%ADgnathus-affinis-native.geojson",
       "breeding_native": null,
       "range_hypothetical": null,
       "passage": null,
@@ -11617,7 +11623,10 @@
       "last_observation": null
     },
     "range_popups": {
-      "range_native": null,
+      "range_native":{
+        "title": "Title",
+        "text": "Description"
+      },
       "breeding_native": null,
       "range_hypothetical": null,
       "passage": null
