@@ -5,7 +5,7 @@
       "type": "Feature",
       "properties": {
         "title": "Fossile Fundstelle Moʻomomi-Dünen",
-        "description": "Ein zwischen 1972 und 1974 entdeckter Unterkiefer bildete 1991 die Grundlage der Erstbeschreibung. Die Funde auf Molokaʻi und Maui lassen auf eine weitere Verbreitung innerhalb des ehemaligen Inselkomplexes Maui Nui schliessen.",
+        "description": "Ein zwischen 1972 und 1974 entdeckter Unterkiefer bildete 1991 die Grundlage der Erstbeschreibung. Die Funde auf Molokai und Maui lassen auf eine Verbreitung der Art innerhalb des ehemaligen Inselkomplexes Maui Nui schliessen.",
         "references": [
           "James & Olson (1991), Descriptions of thirty-two new species of birds from the Hawaiian Islands: Part II. Passeriformes, Ornithological Monographs 46, S. 71; https://repository.si.edu/server/api/core/bitstreams/2bea04f0-b7db-46d9-aa8c-814779759228/content#page=74",
           "Olson & James (1982), Prodromus of the fossil avifauna of the Hawaiian Islands, S. 16 (Abb. 3) und 19; https://repository.si.edu/handle/10088/5224",
@@ -60,7 +60,7 @@
       "type": "Feature",
       "properties": {
         "title": "Fossile Fundstelle Puʻu Makua Cave",
-        "description": "Die Lavaröhre auf 1’463 m Höhe ist als weitere fossile Fundstelle belegt. Aus den Fundorten lässt sich der ursprüngliche Lebensraum der Art jedoch nicht sicher ableiten.",
+        "description": "Die Lavaröhre auf 1’463 m Höhe ist als weitere fossile Fundstelle belegt.",
         "references": [
           "James & Olson (1991), Descriptions of thirty-two new species of birds from the Hawaiian Islands: Part II. Passeriformes, Ornithological Monographs 46, S. 71; https://repository.si.edu/server/api/core/bitstreams/2bea04f0-b7db-46d9-aa8c-814779759228/content#page=74",
           "Olson & James (1991), Ornithological Monographs 45, S. 16 (Fundstellenbeschreibung und Koordinaten); https://repository.si.edu/handle/10088/1745"
