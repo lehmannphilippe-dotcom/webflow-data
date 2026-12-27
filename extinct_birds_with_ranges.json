@@ -20414,7 +20414,7 @@
       "genus_key": "loxops"
     },
     "ranges": {
-      "range_native": null,
+      "range_native": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Loxops%20wolsten%C2%ADholmei_native.geojson",
       "breeding_native": null,
       "range_hypothetical": null,
       "passage": null,
@@ -20423,7 +20423,10 @@
       "last_observation": null
     },
     "range_popups": {
-      "range_native": null,
+      "range_native": {
+        "title": "Historisches Verbreitungsgebiet",
+        "text": "Beschreibung …"
+      },
       "breeding_native": null,
       "range_hypothetical": null,
       "passage": null
