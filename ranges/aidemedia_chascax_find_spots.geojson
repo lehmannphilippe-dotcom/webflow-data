@@ -1,0 +1,42 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Barber’s Point / ʻEwa Plain",
+        "description": "1977 wurden in den Ablagerungen der Kalkebene subfossile Schnabelknochen entdeckt. Ein Unterkiefer diente 1991 als Grundlage der wissenschaftlichen Erstbeschreibung. Die Kartenposition ist annähernd.",
+        "references": [
+          "James, H. F. & Olson, S. L. (1991). Descriptions of Thirty-Two New Species of Birds from the Hawaiian Islands: Part II. Passeriformes. Ornithological Monographs 46, S. 67–69 (Typusfundstelle 50-Oa-B6-100b). https://repository.si.edu/handle/10088/1746",
+          "Regionale Kartenposition gemäss Projektvorlage Haliaeetus_sp_spots.geojson (Barber’s Point / ʻEwa Plain, keine exakte Position der Typusfundstelle)."
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -158.1,
+          21.32
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Mögliche fossile Fundstelle Ulupaʻu Head",
+        "description": "In pleistozänen Seeablagerungen eines ehemaligen Vulkankraters wurden drei fragmentarische Unterkiefer der Gattung Aidemedia gefunden. Ob sie zu Aidemedia chascax gehören, ist nicht geklärt. Die Kartenposition ist annähernd.",
+        "references": [
+          "James, H. F. & Olson, S. L. (1991). Descriptions of Thirty-Two New Species of Birds from the Hawaiian Islands: Part II. Passeriformes. Ornithological Monographs 46, S. 69. https://repository.si.edu/handle/10088/1746",
+          "James, H. F. (1987). A Late Pleistocene Avifauna from the Island of Oahu, Hawaiian Islands, S. 225 und Abb. 1, S. 222. https://repository.si.edu/handle/10088/11424",
+          "USGS, Geolex: Kii Point Limestone, Koordinaten des nahe gelegenen Kiʻi Point als Orientierung. https://ngmdb.usgs.gov/Geolex/Units/KiiPoint_5777.html"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.727,
+          21.455
+        ]
+      }
+    }
+  ]
+}
