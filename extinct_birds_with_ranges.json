@@ -859,7 +859,7 @@
     "ranges": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Maui-Molokai-vollflaechig.geojson",
       "passage": null,
       "breeding_spots": null,
       "find_spots": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/aidemedia_lutetiae_find_spots.geojson",
@@ -868,7 +868,10 @@
     "range_popups": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": {
+        "title": "Title",
+        "text": "Description"
+      },
       "passage": null
     }
   },
@@ -1653,7 +1656,7 @@
     "ranges": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": "https://github.com/lehmannphilippe-dotcom/webflow-data/edit/main/ranges/Maui-vollflaechig.geojson",
       "passage": null,
       "breeding_spots": null,
       "find_spots": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/grallistrix_erdmani_find_spots.geojson",
@@ -1662,7 +1665,10 @@
     "range_popups": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": {
+        "title": "Title",
+        "text": "Description"
+      },
       "passage": null
     }
   },
