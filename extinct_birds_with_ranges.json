@@ -1203,14 +1203,6 @@
       {
         "label": "Sara Citron, Aubrey Keirnan, Vera Weisbecker, Helen James, Andrew N Iwaniuk, Comparative Anatomy Supports the Evolution of Nocturnality in the Extinct Hawaiian Ibis Apteribis, Integrative and Comparative Biology, Volume 66, 2026, icaf159,",
         "url": "https://doi.org/10.1093/icb/icaf159"
-      },
-      {
-        "label": "Wikipedia. Maui-Nui-Ibisse. Deutsche Wikipedia.",
-        "url": "https://de.wikipedia.org/wiki/Maui-Nui-Ibisse"
-      },
-      {
-        "label": "Wikipedia. Apteribis. English Wikipedia.",
-        "url": "https://en.wikipedia.org/wiki/Apteribis"
       }
     ],
     "taxonomy": {
@@ -1222,16 +1214,19 @@
     "ranges": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Maui-vollflaechig.geojson",
       "passage": null,
       "breeding_spots": null,
-      "find_spots": null,
+      "find_spots": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/apteribis_sp_maui_find_spots.geojson",
       "last_observation": null
     },
     "range_popups": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": {
+        "title": "Unbekanntes ursprüngliches Verbreitungsgebiet",
+        "text": "Fossile Funde deuten auf eine Differenzierung nach Höhenlage hin. Während die grössere Form, der Maui-Tieflandibis (Apteribis sp.), vorwiegend trockenere Tieflandregionen bewohnte, bevorzugte der Maui-Hochlandibis (Apteribis brevis) vermutlich feuchtere Bergwälder. Die genaue Ausdehnung und Überschneidung ihrer Verbreitungsgebiete sind unbekannt."
+      },
       "passage": null
     }
   },
@@ -2472,14 +2467,6 @@
       {
         "label": "Sara Citron, Aubrey Keirnan, Vera Weisbecker, Helen James, Andrew N Iwaniuk, Comparative Anatomy Supports the Evolution of Nocturnality in the Extinct Hawaiian Ibis Apteribis, Integrative and Comparative Biology, Volume 66, 2026, icaf159,",
         "url": "https://doi.org/10.1093/icb/icaf159"
-      },
-      {
-        "label": "Wikipedia. Maui-Nui-Ibisse. Deutsche Wikipedia.",
-        "url": "https://de.wikipedia.org/wiki/Maui-Nui-Ibisse"
-      },
-      {
-        "label": "Wikipedia. Apteribis. English Wikipedia.",
-        "url": "https://en.wikipedia.org/wiki/Apteribis"
       }
     ],
     "taxonomy": {
@@ -2491,16 +2478,19 @@
     "ranges": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Maui-vollflaechig.geojson",
       "passage": null,
       "breeding_spots": null,
-      "find_spots": null,
+      "find_spots": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/apteribis_brevis_find_spots.geojson",
       "last_observation": null
     },
     "range_popups": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": {
+        "title": "Unbekanntes ursprüngliches Verbreitungsgebiet",
+        "text": "Fossile Funde deuten auf eine Differenzierung nach Höhenlage hin. Während die grössere Form, der Maui-Tieflandibis (Apteribis sp.), vorwiegend trockenere Tieflandregionen bewohnte, bevorzugte der Maui-Hochlandibis (Apteribis brevis) vermutlich feuchtere Bergwälder. Die genaue Ausdehnung und Überschneidung ihrer Verbreitungsgebiete sind unbekannt."
+      },
       "passage": null
     }
   },
