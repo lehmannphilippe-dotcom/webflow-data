@@ -1,0 +1,82 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Kahawaihapapa Cave",
+        "description": "1988 wurden in einer küstennahen Lavaröhre auf rund 15 m Höhe Ibisreste gefunden, die aufgrund ihrer Grösse der unbeschriebenen Tieflandform zugerechnet werden.",
+        "references": [
+          "Olson, S. L. & James, H. F. (1991). Descriptions of Thirty-Two New Species of Birds from the Hawaiian Islands: Part I. Non-Passeriformes. Ornithological Monographs 45, S. 26–30, Tab. 2–3 und Abb. 6–7. https://repository.si.edu/handle/10088/1745",
+          "Olson & James (1991), Ornithological Monographs 45, S. 15 (Fundstellenbeschreibung mit approximativen Koordinaten). https://repository.si.edu/handle/10088/1745",
+          "Comparative Anatomy Supports the Evolution of Nocturnality in the Extinct Hawaiian Ibis Apteribis (2025). Integrative and Comparative Biology. https://doi.org/10.1093/icb/icaf159 (taxonomische Zuordnung vieler Fossilien weiterhin offen)."
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.25,
+          20.61667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Puʻu Naio Cave",
+        "description": "In einer Lavaröhre auf 305 m Höhe wurden zahlreiche Ibisreste gefunden. Die grösseren Knochen werden der Tieflandform zugerechnet; kleinere könnten von Apteribis brevis stammen.",
+        "references": [
+          "Olson, S. L. & James, H. F. (1991). Descriptions of Thirty-Two New Species of Birds from the Hawaiian Islands: Part I. Non-Passeriformes. Ornithological Monographs 45, S. 26–30, Tab. 2–3 und Abb. 6–7. https://repository.si.edu/handle/10088/1745",
+          "Olson & James (1991), Ornithological Monographs 45, S. 15 (Fundstellenbeschreibung mit approximativen Koordinaten). https://repository.si.edu/handle/10088/1745",
+          "Comparative Anatomy Supports the Evolution of Nocturnality in the Extinct Hawaiian Ibis Apteribis (2025). Integrative and Comparative Biology. https://doi.org/10.1093/icb/icaf159 (taxonomische Zuordnung vieler Fossilien weiterhin offen)."
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.4,
+          20.61667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Lua Lepo",
+        "description": "In einer Lavaröhre auf 808 m Höhe wurden zahlreiche Ibisreste gefunden. Die Knochenmasse weisen auf die grössere, unbeschriebene Tieflandform hin.",
+        "references": [
+          "Olson, S. L. & James, H. F. (1991). Descriptions of Thirty-Two New Species of Birds from the Hawaiian Islands: Part I. Non-Passeriformes. Ornithological Monographs 45, S. 26–30, Tab. 2–3 und Abb. 6–7. https://repository.si.edu/handle/10088/1745",
+          "Olson & James (1991), Ornithological Monographs 45, S. 15 (Fundstellenbeschreibung mit approximativen Koordinaten). https://repository.si.edu/handle/10088/1745",
+          "Comparative Anatomy Supports the Evolution of Nocturnality in the Extinct Hawaiian Ibis Apteribis (2025). Integrative and Comparative Biology. https://doi.org/10.1093/icb/icaf159 (taxonomische Zuordnung vieler Fossilien weiterhin offen)."
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.33333,
+          20.63333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Wahrscheinliche fossile Fundstelle Auwahi Cave",
+        "description": "Auf rund 1’145 m Höhe wurden Ibisreste unterschiedlicher Grösse entdeckt. Neben Apteribis brevis könnte hier auch die grössere Tieflandform vorgekommen sein. Die Kartenposition zeigt das ungefähre Fundgebiet.",
+        "references": [
+          "Olson, S. L. & James, H. F. (1991). Descriptions of Thirty-Two New Species of Birds from the Hawaiian Islands: Part I. Non-Passeriformes. Ornithological Monographs 45, S. 26–30, Tab. 2–3 und Abb. 6–7. https://repository.si.edu/handle/10088/1745",
+          "Comparative Anatomy Supports the Evolution of Nocturnality in the Extinct Hawaiian Ibis Apteribis (2025). Integrative and Comparative Biology. https://doi.org/10.1093/icb/icaf159 (taxonomische Zuordnung vieler Fossilien weiterhin offen).",
+          "Olson & James (1991), S. 25–27 (Fundhöhe 1’145 m; Lageangabe der allgemeinen Fundstellenbeschreibung ist widersprüchlich). https://repository.si.edu/handle/10088/1745",
+          "Medeiros et al. (2014). Dry Forest Restoration and Unassisted Native Tree Seedling Recruitment at Auwahi, Maui. Pacific Science 68, S. 36. https://doi.org/10.2984/68.1.3 (regionale Koordinate des Auwahi-Waldgebiets, keine exakte Höhlenposition)."
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.34,
+          20.64
+        ]
+      }
+    }
+  ]
+}
