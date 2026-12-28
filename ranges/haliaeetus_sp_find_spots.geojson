@@ -4,8 +4,8 @@
     {
       "type": "Feature",
       "properties": {
-        "title": "Barber’s Point / Ewa Plain sinkhole deposits (Kalaeloa, Oʻahu)",
-        "description": "Mindestens zwei Individuen aus einem grossen Sinkhole in angehobenem Kalkriff der Ewa Plain; explizit genannt als Bishop Museum archaeological site 50-Oa-B6-22. Zusätzlich spätere Funde aus kleineren Sinkholes im Umfeld."
+        "title": "Fossile Fundstelle Barber’s Point",
+        "description": "In einer grossen Doline im Kalkriff der Ewa Plain wurden subfossile Knochen von mindestens zwei Individuen entdeckt."
       },
       "geometry": {
         "type": "Point",
@@ -18,8 +18,8 @@
     {
       "type": "Feature",
       "properties": {
-        "title": "Kalaeloa Unit, Pearl Harbor National Wildlife Refuge (Oʻahu)",
-        "description": "Weitere Adlerknochen aus kleineren Sinkholes der Kalaeloa Unit; in der Literatur als spätere zusätzliche Funde erwähnt."
+        "title": "Fossile Fundstellen Kalaeloa Unit",
+        "description": "In kleineren Dolinen des heutigen Schutzgebiets wurden weitere subfossile Adlerknochen gefunden."
       },
       "geometry": {
         "type": "Point",
@@ -32,8 +32,8 @@
     {
       "type": "Feature",
       "properties": {
-        "title": "Moomomi Dunes (Molokaʻi)",
-        "description": "Subfossile Funde aus Küstendünen nahe Meereshöhe; mehrere Individuen. Holocene Ablagerungen."
+        "title": "Fossile Fundstellen Mōʻomomi-Dünen",
+        "description": "In küstennahen Dünenablagerungen aus dem Holozän wurden subfossile Adlerknochen gefunden."
       },
       "geometry": {
         "type": "Point",
@@ -46,8 +46,8 @@
     {
       "type": "Feature",
       "properties": {
-        "title": "Deep lava vent cave, south slope of Mt. Haleakalā (Maui)",
-        "description": "Nahezu vollständiges assoziiertes Skelett aus einer tiefen Lava-Vent-Höhle am Südhang des Haleakalā; radiokarbondatiert auf ca. 3’500 cal BP."
+        "title": "Fossile Fundstelle am Südhang des Haleakalā",
+        "description": "In einer tiefen Lavahöhle auf rund 1’460 m Höhe wurde ein nahezu vollständiges Skelett entdeckt. Es ist rund 3’500 Jahre alt."
       },
       "geometry": {
         "type": "Point",
