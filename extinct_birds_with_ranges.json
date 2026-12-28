@@ -1657,7 +1657,7 @@
     "ranges": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": "https://github.com/lehmannphilippe-dotcom/webflow-data/edit/main/ranges/Maui-vollflaechig.geojson",
+      "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Maui-vollflaechig.geojson",
       "passage": null,
       "breeding_spots": null,
       "find_spots": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/grallistrix_erdmani_find_spots.geojson",
