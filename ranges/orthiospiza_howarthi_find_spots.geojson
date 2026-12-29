@@ -1,0 +1,62 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Lua Manu",
+        "description": "1984 wurde in einer Lavaröhre im Regenwald des oberen Kīpahulu-Tals auf 1’830 m Höhe ein Teilskelett entdeckt, das 1991 als Grundlage der Erstbeschreibung diente. Die Kartenposition zeigt nur das ungefähre Fundgebiet.",
+        "references": [
+          "James & Olson (1991), Descriptions of thirty-two new species of birds from the Hawaiian Islands: Part II. Passeriformes, Ornithological Monographs 46, S. 47–52; https://repository.si.edu/handle/10088/1746",
+          "Olson & James (1991), Ornithological Monographs 45, S. 16–17 (Fundstellenbeschreibungen); https://repository.si.edu/handle/10088/1745",
+          "Medeiros, Loope & James (1989), Caves, bird bones, and beetles: New discoveries in rain forests of Haleakala, Park Science 9(2), S. 20–21; https://irma.nps.gov/DataStore/FileSource/Get/2199975?filename=ParkScience09%282%29Winter1989_20-21_Medeiros_et_al_1091.pdf",
+          "Gillespie & Rivera (2007), Free-living spiders of the genus Ariamnes in Hawaii, Journal of Arachnology 35, S. 25: regionale Koordinate im Kīpahulu-Tal auf 1’830 m vom 27. April 1988, nicht ausdrücklich die Höhlenkoordinate; https://www.americanarachnology.org/journal-joa/joa-all-volumes/detail/article/download/arac-35-1-11.pdf/?no_cache=1#page=15"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.13,
+          20.72
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Puʻu Makua Cave",
+        "description": "In einer Lavaröhre auf 1’463 m Höhe wurden ein Oberkiefer und Teile eines Unterkiefers gefunden, die vermutlich von einem Jungvogel stammen.",
+        "references": [
+          "James & Olson (1991), Descriptions of thirty-two new species of birds from the Hawaiian Islands: Part II. Passeriformes, Ornithological Monographs 46, S. 47–52; https://repository.si.edu/handle/10088/1746",
+          "Olson & James (1991), Ornithological Monographs 45, S. 16–17 (Fundstellenbeschreibungen); https://repository.si.edu/handle/10088/1745"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.35,
+          20.66667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Auwahi Cave",
+        "description": "In einer Lavaröhre auf rund 1’145 m Höhe wurden Kieferknochen und ein Oberarmknochen entdeckt, vermutlich von einem Jungvogel. Die Kartenposition zeigt nur das ungefähre Fundgebiet.",
+        "references": [
+          "James & Olson (1991), Descriptions of thirty-two new species of birds from the Hawaiian Islands: Part II. Passeriformes, Ornithological Monographs 46, S. 47–52; https://repository.si.edu/handle/10088/1746",
+          "Olson & James (1991), Ornithological Monographs 45, S. 16–17 (Fundstellenbeschreibungen); https://repository.si.edu/handle/10088/1745",
+          "Die Höhe 1’145 m folgt James & Olson (1991), S. 52; die allgemeinen Fundstellenangaben in Teil I, S. 16 sind widersprüchlich. Regionale Position nach Shiels, Medeiros & von Allmen (2017), Shifts in an invasive rodent community favoring black rats following restoration of native forest, Auwahi-Waldgebiet (keine Höhlenkoordinate); https://www.academia.edu/54092843/Shifts_in_an_invasive_rodent_community_favoring_Black_rats_Rattus_rattus_following_restoration_of_native_forest"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.34,
+          20.64
+        ]
+      }
+    }
+  ]
+}

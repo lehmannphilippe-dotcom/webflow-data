@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Auwahi Cave",
+        "description": "In einer Lavaröhre auf rund 1’145 m Höhe wurde 1982 ein Teilskelett entdeckt, das 1991 die Grundlage der wissenschaftlichen Erstbeschreibung bildete. Die Kartenposition zeigt das ungefähre Fundgebiet.",
+        "references": [
+          "Olson & James (1991), Descriptions of thirty-two new species of birds from the Hawaiian Islands: Part I. Non-Passeriformes, Ornithological Monographs 45, S. 45–47; https://repository.si.edu/handle/10088/1745",
+          "Olson & James (1991), Ornithological Monographs 45, S. 16 und 46 (Fundstellenbeschreibung und Höhe); https://repository.si.edu/handle/10088/1745",
+          "Medeiros et al. (2014), Pacific Science, S. 36 (regionale Koordinaten des Auwahi-Waldgebiets, keine genaue Höhlenposition); https://static1.squarespace.com/static/573a2a872fe131b2351c0330/t/575a2edf27d4bd5d73013832/1465528034054/Medeiros_et_al_2014-Pacific%2BSciene%2BAuwahi.pdf#page=5"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.34,
+          20.64
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Puʻu Naio Cave",
+        "description": "In den Sedimenten einer Lavaröhre auf 305 m Höhe wurden subfossile Knochen entdeckt, die zunächst als Branta sp. dokumentiert und später Branta hylobadistes zugeordnet wurden.",
+        "references": [
+          "Olson & James (1991), Descriptions of thirty-two new species of birds from the Hawaiian Islands: Part I. Non-Passeriformes, Ornithological Monographs 45, S. 45–47; https://repository.si.edu/handle/10088/1745",
+          "James et al. (1987), Radiocarbon dates on bones of extinct birds from Hawaii, PNAS 84, S. 2350–2354 (Fundstelle und Branta sp. auf S. 2353, in Olson & James 1991 als Synonym zitiert); https://repository.si.edu/server/api/core/bitstreams/eda3b603-a83a-437e-9d9c-8a9ef2331a21/content",
+          "Olson & James (1991), Ornithological Monographs 45, S. 15 (Fundstellenbeschreibung und ungefähre Koordinaten); https://repository.si.edu/handle/10088/1745"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.4,
+          20.61667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstellen im oberen Kīpahulu-Tal",
+        "description": "In Lavaröhren im Bergregenwald auf rund 1’830–1’860 m Höhe wurden subfossile Überreste nachgewiesen. Die Kartenposition zeigt das ungefähre Fundgebiet.",
+        "references": [
+          "James, H. F. (1995), Prehistoric Extinctions and Ecological Changes on Oceanic Islands, in Vitousek et al. (Hrsg.), Islands, Ecological Studies 115 (Kīpahulu-Faunenliste mit Branta hylobadistes); https://repository.si.edu/server/api/core/bitstreams/c574743a-476e-4c87-8253-1ecff6c06d1e/content#page=10",
+          "Olson & James (1991), Ornithological Monographs 45, S. 16–17 (Fundstellenbeschreibungen); https://repository.si.edu/handle/10088/1745",
+          "Medeiros, Loope & James (1989), Caves, bird bones, and beetles: New discoveries in rain forests of Haleakala, Park Science 9(2), S. 20–21; https://irma.nps.gov/DataStore/FileSource/Get/2199975?filename=ParkScience09%282%29Winter1989_20-21_Medeiros_et_al_1091.pdf",
+          "Gillespie & Rivera (2007), Free-living spiders of the genus Ariamnes in Hawaii, Journal of Arachnology 35, S. 25 (regionale Position im oberen Kīpahulu-Tal, keine Höhlenkoordinate); https://www.americanarachnology.org/journal-joa/joa-all-volumes/detail/article/download/arac-35-1-11.pdf/?no_cache=1#page=15"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.13,
+          20.72
+        ]
+      }
+    }
+  ]
+}
