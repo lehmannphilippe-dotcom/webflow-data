@@ -340,16 +340,19 @@
     "ranges": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Maui-vollflaechig.geojson",
       "passage": null,
       "breeding_spots": null,
-      "find_spots": null,
+      "find_spots": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/chloridops_sp_maui_find_spots.geojson",
       "last_observation": null
     },
     "range_popups": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical":  {
+        "title": "Unbekanntes ursprüngliches Verbreitungsgebiet",
+        "text": "Bislang ist nur ein einzelner Unterkiefer von Maui bekannt. Vermutlich besiedelte die Art trockene bis mesische Wälder tieferer Lagen. Ihre ursprüngliche Verbreitung lässt sich jedoch nicht rekonstruieren."
+      },
       "passage": null
     }
   },
@@ -615,16 +618,19 @@
     "ranges": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Maui-vollflaechig.geojson",
       "passage": null,
       "breeding_spots": null,
-      "find_spots": null,
+      "find_spots": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/vangulifer_neophasis_find_spots.geojson",
       "last_observation": null
     },
     "range_popups": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": {
+        "title": "Unbekanntes ursprüngliches Verbreitungsgebiet",
+        "text": "Fossilfunde an den südlichen Hängen des Haleakalā belegen ein Vorkommen zwischen 305 und 1’463 m Höhe. Die ursprüngliche Verbreitung innerhalb Mauis lässt sich anhand der wenigen Funde nicht zuverlässig rekonstruieren."
+      },
       "passage": null
     }
   },
@@ -674,16 +680,19 @@
     "ranges": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Maui-vollflaechig.geojson",
       "passage": null,
       "breeding_spots": null,
-      "find_spots": null,
+      "find_spots": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/vangulifer_mirandus_find_spots.geojson",
       "last_observation": null
     },
     "range_popups": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical":  {
+        "title": "Unbekanntes ursprüngliches Verbreitungsgebiet",
+        "text": "Fossilfunde an den südlichen Hängen des Haleakalā belegen ein Vorkommen zwischen 305 und 808 m Höhe. Ob die Art auch andere Regionen und Lebensräume Mauis besiedelte, ist unbekannt."
+      },
       "passage": null
     }
   },
