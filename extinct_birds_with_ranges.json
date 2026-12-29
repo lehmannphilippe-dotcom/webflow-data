@@ -64,8 +64,8 @@
     "ai_reference_type": null,
     "last_seen": "1500",
     "location": {
-      "lat": 20.825068,
-      "lng": -156.400922
+      "lat": 20.779285,
+      "lng": -156.331863
     },
     "habitat": "Maui (Hawaii)",
     "images": {
@@ -74,7 +74,7 @@
     },
     "panel": {
       "description": "<p>Von dieser bislang unbeschriebenen Form von Maui sind ausschliesslich subfossile Überreste bekannt. Aufgrund morphologischer Ähnlichkeiten wurde sie vorläufig in die Nähe der Gattung Chaetoptila gestellt. Auffällig war insbesondere der im Vergleich zum Schmalfedermoho (Chaetoptila angustipluma) deutlich schmalere Schnabel.</p><p>Sowohl die Gattungszuordnung als auch der Artstatus sind jedoch ungeklärt. Es ist daher nicht sicher, ob die Form tatsächlich zur Gattung Chaetoptila gehörte. Aufgrund der morphologischen Unterschiede könnte es sich um eine eigenständige, bislang unbeschriebene Art gehandelt haben. In der wissenschaftlichen Literatur wird sie deshalb vorsichtig als cf. Chaetoptila sp. geführt.</p><p>Über das Aussehen und die Lebensweise dieser Form ist nichts bekannt. Falls die angenommene Verwandtschaft mit Chaetoptila zutrifft, könnte sie eine ähnliche Lebensweise wie der Schmalfedermoho und andere Mohoidae besessen haben. Eine Ernährung mit Nektar und möglicherweise Wirbellosen ist daher denkbar, lässt sich anhand der bislang bekannten Fossilien jedoch nicht direkt nachweisen.</p>",
-      "habitat_text": "<p>Die bislang bekannten Überreste stammen von Maui. Fossilien dieser Form wurden in der Puʻu-Naio-Höhle an der südwestlichen Flanke des Haleakalā gefunden. Die Höhle liegt auf ungefähr 305 Metern Höhe und enthält umfangreiche holozäne Ablagerungen mit zahlreichen ausgestorbenen Vogelarten. Die dortigen Sedimente reichen mindestens etwa 8'000 Jahre zurück.</p><p>Welche Lebensräume die schmalschnäblige Form tatsächlich bevorzugte, lässt sich aus dem Fundort allein nicht sicher ableiten. Die Lage der Puʻu-Naio-Höhle zeigt jedoch, dass sie zumindest im Bereich der tieferen bis mittleren Höhenlagen Mauis vorkam.</p>",
+      "habitat_text": "<p>Die bislang bekannten subfossilen Überreste stammen ausschliesslich von Maui. Die genauen Fundorte sind in der wissenschaftlichen Literatur jedoch nicht näher dokumentiert.</p><p>Aufgrund der spärlichen Fossilfunde lassen sich weder der bevorzugte Lebensraum noch die Höhenverbreitung oder die ursprüngliche geografische Verbreitung dieser Form zuverlässig rekonstruieren. Auch ein Vorkommen auf weiteren Inseln des Hawaii-Archipels kann nicht ausgeschlossen werden.</p>",
       "extinction_text": "<p>Wann die schmalschnäblige Form von Maui ausstarb, ist nicht bekannt. Es liegen keine historischen Beobachtungen vor, und die bekannten Fossilien erlauben bislang keine genaue Bestimmung ihres letzten Vorkommens. Sie wird deshalb zu den prähistorisch ausgestorbenen Vögeln Hawaiʻis gerechnet.</p><p>Auch die Ursachen ihres Verschwindens sind unbekannt. Für zahlreiche prähistorisch ausgestorbene hawaiische Vogelarten werden Veränderungen der ursprünglichen Lebensräume sowie direkte und indirekte Auswirkungen der menschlichen Besiedlung als mögliche Faktoren diskutiert. Für die schmalschnäblige cf. Chaetoptila-Form von Maui lässt sich jedoch keine bestimmte Aussterbeursache direkt nachweisen.</p>"
     },
     "references": [
@@ -100,7 +100,7 @@
     "ranges": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Maui-vollflaechig.geojson",
       "passage": null,
       "breeding_spots": null,
       "find_spots": null,
@@ -109,7 +109,10 @@
     "range_popups": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": {
+        "title": "Unbekanntes ursprüngliches Verbreitungsgebiet",
+        "text": "Subfossile Überreste sind ausschliesslich von Maui bekannt. Die genauen Fundorte, der ursprüngliche Lebensraum und die geografische Verbreitung dieser wissenschaftlich noch nicht beschriebenen Form sind weitgehend unbekannt."
+      },
       "passage": null
     }
   },
