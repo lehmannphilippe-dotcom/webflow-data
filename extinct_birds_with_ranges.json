@@ -15884,14 +15884,6 @@
       {
         "label": "BirdLife International 2019. Melamprosops phaeosoma. The IUCN Red List of Threatened Species. Version 2019-3. Downloaded on 12 April 2026.",
         "url": "https://www.iucnredlist.org/species/22720863/153774712"
-      },
-      {
-        "label": "Wikipedia. Weisswangen-Kleidervogel. Deutsche Wikipedia.",
-        "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fwangen-Kleidervogel"
-      },
-      {
-        "label": "Wikipedia. Poʻouli. English Wikipedia.",
-        "url": "https://en.wikipedia.org/wiki/Po%CA%BBouli"
       }
     ],
     "taxonomy": {
@@ -15911,8 +15903,8 @@
     },
     "range_popups": {
       "range_native": {
-        "title": "Historisches Verbreitungsgebiet",
-        "text": "Beschreibung …"
+        "title": "Ungefähres historisches Verbreitungsgebiet",
+        "text": "Die letzten bekannten Lebensräume lagen in den feuchten ʻŌhiʻa-Wäldern an den nordöstlichen Hängen des Haleakalā zwischen 1’400 und 2’100 m Höhe. Subfossile Funde belegen zudem ein früheres Vorkommen in trockeneren Wäldern der Leeseite zwischen 300 und 1’500 m Höhe. Das ursprüngliche Verbreitungsgebiet war vermutlich deutlich grösser."
       },
       "breeding_native": null,
       "range_hypothetical": null,
