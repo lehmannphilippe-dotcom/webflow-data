@@ -1,0 +1,24 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Puʻu Naio Cave",
+        "description": "In einer Lavaröhre auf 305 m Höhe wurde ein nahezu vollständig erhaltener Unterkiefer entdeckt. Er ist kleiner als jener von Chloridops wahi. Ob der Fund eine eigenständige Art repräsentiert, ist bislang ungeklärt.",
+        "references": [
+          "James & Olson (1991), Descriptions of thirty-two new species of birds from the Hawaiian Islands: Part II. Passeriformes, Ornithological Monographs 46, S. 40 (USNM 445786); https://repository.si.edu/server/api/core/bitstreams/2bea04f0-b7db-46d9-aa8c-814779759228/content#page=43",
+          "James et al. (1987), Puu Naio Cave, PNAS, S. 2350 (Fundstellenbeschreibung, Höhe und Koordinaten 20°37′ N, 156°24′ W); https://repository.si.edu/server/api/core/bitstreams/eda3b603-a83a-437e-9d9c-8a9ef2331a21/content#page=1",
+          "James (2004), The osteology and phylogeny of the Hawaiian finch radiation (Fringillidae: Drepanidini), including extinct taxa, Zoological Journal of the Linnean Society 141, 207–255 (USNM 445786); https://repository.si.edu/server/api/core/bitstreams/568095b7-de5c-4daf-a4bd-7a466492e363/content#page=43"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.4,
+          20.61667
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Puʻu Naio Cave",
+        "description": "In einer Lavaröhre auf 305 m Höhe wurden zwei Oberkiefer und sieben Unterkieferfragmente entdeckt. Ein 1988 gefundener Oberkiefer bildete 1991 die Grundlage der wissenschaftlichen Erstbeschreibung.",
+        "references": [
+          "James & Olson (1991), Descriptions of thirty-two new species of birds from the Hawaiian Islands: Part II. Passeriformes, Ornithological Monographs 46, S. 63–65; https://repository.si.edu/bitstream/handle/10088/1746/VZ_235_New_Hawaiian_passerines.pdf#page=66",
+          "Olson & James (1991), Descriptions of thirty-two new species of birds from the Hawaiian Islands: Part I. Non-Passeriformes, Ornithological Monographs 45, S. 15 (Fundstellenbeschreibung, Höhe und ungefähre Koordinaten); https://repository.si.edu/bitstream/handle/10088/1745/VZ_234_New_Hawaiian_non-passer.pdf#page=18",
+          "Smithsonian Institution, Holotyp USNM 445807; https://collections.si.edu/search/detail/edanmdm%3Anmnhpaleobiology_3368485"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.4,
+          20.61667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Lua Lepo",
+        "description": "In einer Lavaröhre auf 808 m Höhe wurde ein weiterer subfossiler Oberkiefer gefunden.",
+        "references": [
+          "James & Olson (1991), Descriptions of thirty-two new species of birds from the Hawaiian Islands: Part II. Passeriformes, Ornithological Monographs 46, S. 63–65; https://repository.si.edu/bitstream/handle/10088/1746/VZ_235_New_Hawaiian_passerines.pdf#page=66",
+          "Olson & James (1991), Descriptions of thirty-two new species of birds from the Hawaiian Islands: Part I. Non-Passeriformes, Ornithological Monographs 45, S. 15 (Fundstellenbeschreibung, Höhe und ungefähre Koordinaten); https://repository.si.edu/bitstream/handle/10088/1745/VZ_234_New_Hawaiian_non-passer.pdf#page=18"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.33333,
+          20.63333
+        ]
+      }
+    }
+  ]
+}
