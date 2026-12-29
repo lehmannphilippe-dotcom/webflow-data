@@ -2907,18 +2907,30 @@
       "panel": "https://cdn.prod.website-files.com/6a2856622c4f26c0e72a657b/6b339964cfdab8f54fb1bb7c_Ptaio%C2%ADchen%20pau.jpg"
     },
     "panel": {
-      "description": "",
-      "habitat_text": "",
-      "extinction_text": ""
+      "description": "<p>Der Kleinschnabel-Moa-Nalo (Ptaiochen pau) war ein grosser, vollständig flugunfähiger Entenvogel (Anatidae) und der einzige bekannte Vertreter der Gattung Ptaiochen. Mit einem geschätzten Körpergewicht von etwa 4,7–5,2 kg gehörte er zu den kleineren Moa-Nalos. Charakteristisch waren sein massiger Körperbau, seine kräftigen Hinterbeine und die stark zurückgebildeten Flügel.</p><p>Von den Vertretern der nahe verwandten Gattung Thambetochen unterschied sich die Art insbesondere durch ihren proportional kürzeren und höheren Schnabel sowie ihren rundlicheren Schädel. Beide Kiefer besassen knöcherne, zahnartige Fortsätze entlang der Schnabelränder. Diese dienten wahrscheinlich dem Abbeissen und Zerkleinern von Pflanzenmaterial.</p><p>Der Kleinschnabel-Moa-Nalo war vermutlich ein überwiegend blattfressender Pflanzenfresser (Folivor). Zu seiner Nahrung könnten Blätter, junge Triebe und Farne gehört haben. Über die Gefiederfärbung, das Sozialverhalten und die Fortpflanzung der Art ist nichts bekannt.</p>",
+      "habitat_text": "<p>Die Art ist bislang ausschliesslich von der Insel Maui bekannt. Im Gegensatz zu anderen Moa-Nalos scheint der Kleinschnabel Moa-Nalo weitgehend auf die höher gelegenen Lebensräume beschränkt gewesen zu sein.</p><p>Subfossile Überreste wurden bisher in Höhenlagen an den Hängen des Vulkans Haleakalā zwischen 1’145 und 1’860 m nachgewiesen.</p><p>Während der Grossschnabel Moa-Nalo (Thambetochen chauliodous) in tieferen Lagen dominierte, war der Kleinschnabel Moa-Nalo in höher gelegenen Fundstätten deutlich häufiger. In den Höhlen des oberen Kīpahulu-Tals ist er sogar der einzige bislang nachgewiesene Moa-Nalo. Diese unterschiedliche Höhenverbreitung deutet darauf hin, dass die beiden Arten unterschiedliche ökologische Nischen besetzten.</p><p>Der Kleinschnabel-Moa-Nalo bewohnte vermutlich mesische bis feuchte montane Wälder mit einer ausgeprägten Unterwuchsvegetation. Seine genauen Lebensraumansprüche und die ursprüngliche Ausdehnung seines Verbreitungsgebiets sind jedoch nicht bekannt.</p>",
+      "extinction_text": "<p>Der genaue Zeitpunkt des Aussterbens ist unbekannt. Angenommen wird, dass die Art im Zusammenhang mit der polynesischen Besiedlung Hawaiis verschwand. Als mögliche Ursachen gelten die Bejagung, die Veränderung der einheimischen Vegetation sowie die Prädation durch eingeschleppte Säugetiere, insbesondere Ratten.</p><p>Aufgrund seiner Verbreitung in höher gelegenen Lebensräumen könnte der Kleinschnabel-Moa-Nalo länger überlebt haben als andere, vorwiegend in tieferen Lagen verbreitete Moa-Nalos. Diese Annahme lässt sich bislang jedoch nicht durch datierte Knochenfunde bestätigen.</p><p>Da für die Art keine publizierte Datierung ihres jüngsten fossilen Nachweises vorliegt, lässt sich auch ein Aussterben vor der menschlichen Besiedlung durch natürliche klimatische Veränderungen nicht sicher ausschliessen.</p>"
     },
     "references": [
       {
-        "label": "Test BirdLife Schweiz",
-        "url": "https://www.birdlife.ch/"
-      },
+        "label": "Olson, S. L. & James, H. F. (1991). Descriptions of Thirty-Two New Species of Birds from the Hawaiian Islands: Part I. Non-Passeriformes. Ornithological Monographs, 45, 1–88.",
+        "url": "https://www.biologicaldiversity.org/campaigns/global_owl_project/descriptions/Fossil_owls/Genus%20Grallistrix%20Olson%20and%20James%201991.pdf"
+        },
       {
-        "label": "Test BirdLife Schweiz",
-        "url": "https://www.birdlife.ch/"
+        "label": "Sorenson, M. D. et al. (1999). Relationships of the extinct moa-nalos, flightless Hawaiian waterfowl, based on ancient DNA. Proceedings of the Royal Society B, 266, 2187–2193.",
+        "url": "https://repository.si.edu/server/api/core/bitstreams/7fa25f7c-daea-487b-8d03-25cea7b47f59/content"
+        },
+      {
+        "label": "James, H. F. & Burney, D. A. (1997). The diet and ecology of Hawaii's extinct flightless waterfowl: evidence from coprolites. Biological Journal of the Linnean Society, 62, 279–297.",
+        "url": "https://repository.si.edu/server/api/core/bitstreams/ce259594-4eaf-45dd-acfb-2d33d62a5201/content"
+        },
+      {
+        "label": "Iwaniuk, A. N. et al. (2004). A comparative test of the correlated evolution of flightlessness and relative brain size in birds. Journal of Zoology, 263, 317–327.",
+        "url": "https://repository.si.edu/server/api/core/bitstreams/ff65a40a-1c0d-435e-88b8-23f6ca61defc/content"
+        },
+      {
+        "label": "Harmon, K. C., Price, M. R. & Winter, K. B. (2026). The “regime shift extinctions” hypothesis and mass extinction of waterbirds in Hawaiʻi. Ecosphere.",
+        "url": "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecs2.70445"
       }
     ],
     "taxonomy": {
