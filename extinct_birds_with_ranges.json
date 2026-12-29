@@ -2701,7 +2701,7 @@
     "ranges": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Maui-vollflaechig.geojson",
       "passage": null,
       "breeding_spots": null,
       "find_spots": null,
@@ -11586,8 +11586,8 @@
     "ai_reference_type": "illustration",
     "last_seen": "1999",
     "location": {
-      "lat": 20.748508,
-      "lng": -156.173836
+      "lat": 20.763994,
+      "lng": -156.194961
     },
     "habitat": "Maui (Hawaii)",
     "images": {
