@@ -11610,13 +11610,13 @@
     },
     "range_popups": {
       "range_native":  {
-        "title": "Title",
-        "text": "Description"
+        "title": "Letztes bekanntes Verbreitungsgebiet",
+        "text": "Anfang der 1980er-Jahre war das Verbreitungsgebiet auf rund 20 km² feuchter Bergwälder zwischen 1’100 und 2’100 m Höhe geschrumpft. Dies entsprach nur noch etwa zwei Prozent des vermuteten ursprünglichen Verbreitungsgebietes. Die letzten bestätigten Nachweise stammen aus dem Hanawi Natural Area Reserve."
       },
       "breeding_native": null,
       "range_hypothetical": {
-        "title": "Title",
-        "text": "Description"
+        "title": "Mögliches ursprüngliches Verbreitungsgebiet",
+        "text": "Die Fläche zeigt vereinfacht das vermutete ursprüngliche Verbreitungsgebiet des Maui-Akepakleidervogels in den feuchten Bergwäldern West-Mauis sowie an den Nord- und Osthängen des Haleakalā. Die ursprüngliche Ausdehnung lässt sich nur annähernd rekonstruieren."
       },
       "passage": null
     }
