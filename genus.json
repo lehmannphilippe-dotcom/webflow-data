@@ -1,5 +1,33 @@
 [
   {
+    "id": "ptaiochen",
+    "family": "Thambetochenini (Moa-Nalos)",
+    "family_key": "thambetochenini",
+    "name": {
+      "de": "Ptaiochen",
+      "lat": "Ptaiochen",
+      "en": "Ptaiochen"
+    },
+    "extinction_date": "1200",
+    "panel": {
+      "description": "description": "<p>Die ausgestorbene Gattung Ptaiochen gehörte zu den Moa-Nalos, einer auf Hawaii endemischen Gruppe grosser, flugunfähiger Entenvögel (Anatidae). Die Gattung umfasst mit dem Kleinschnabel-Moa-Nalo (Ptaiochen pau) nur eine bekannte Art.</p><p>Von der nahe verwandten Gattung Thambetochen unterschied sich Ptaiochen insbesondere durch den proportional kürzeren Schnabel, den rundlicheren Schädel und die weiter vorne gelegenen Nasenöffnungen. Beide Kiefer besassen knöcherne, zahnartige Fortsätze entlang der Schnabelränder, die jedoch insbesondere am Unterkiefer deutlich schwächer ausgeprägt waren als bei Thambetochen. Der Schnabel erreichte zudem nicht die extreme Höhe und Breite des Schnabels der Gattung Chelychelynechen.</p><p>Wie die übrigen Moa-Nalos war Ptaiochen vermutlich ein überwiegend blattfressender Pflanzenfresser. Die unterschiedlichen Schnabelformen innerhalb der Moa-Nalos könnten auf eine Spezialisierung hinsichtlich der bevorzugten Nahrungspflanzen hindeuten. Direkte Nachweise zur Zusammensetzung der Nahrung von Ptaiochen liegen jedoch nicht vor.</p><p>Obwohl Ptaiochen und Thambetochen auf Maui nebeneinander existierten, scheinen sie unterschiedliche Höhenlagen bevorzugt zu haben. Während Thambetochen vor allem in tieferen Lagen verbreitet war, stammten die meisten subfossilen Überreste von Ptaiochen aus höher gelegenen Regionen des Haleakalā. Dies deutet auf eine ökologische Differenzierung innerhalb der Moa-Nalos hin.</p><p>Molekulargenetische Untersuchungen subfossiler Knochen aus dem Jahr 1999 weisen darauf hin, dass sich die evolutionären Linien von Ptaiochen und Thambetochen bereits vor etwa 3,1 Millionen Jahren voneinander trennten. Diese zeitliche Einordnung beruht jedoch auf einer groben molekulargenetischen Schätzung und ist mit erheblichen Unsicherheiten verbunden.</p>"
+    },
+    "references": [
+      {
+        "label": "Olson, S. L. & James, H. F. (1991). Descriptions of Thirty-Two New Species of Birds from the Hawaiian Islands: Part I. Non-Passeriformes. Ornithological Monographs, 45, 1–88.",
+        "url": "https://www.biologicaldiversity.org/campaigns/global_owl_project/descriptions/Fossil_owls/Genus%20Grallistrix%20Olson%20and%20James%201991.pdf"
+      },
+      {
+        "label": "Sorenson, M. D. et al. (1999). Relationships of the extinct moa-nalos, flightless Hawaiian waterfowl, based on ancient DNA. Proceedings of the Royal Society B, 266, 2187–2193.",
+        "url": "https://repository.si.edu/server/api/core/bitstreams/7fa25f7c-daea-487b-8d03-25cea7b47f59/content"
+       },
+      {
+        "label": "James, H. F. & Burney, D. A. (1997). The diet and ecology of Hawaii's extinct flightless waterfowl: evidence from coprolites. Biological Journal of the Linnean Society, 62, 279–297.",
+        "url": "https://repository.si.edu/server/api/core/bitstreams/ce259594-4eaf-45dd-acfb-2d33d62a5201/content"
+      }
+    ]
+  },
+  {
     "id": "viridonia",
     "family": "Kleidervögel (Drepanidini)",
     "family_key": "drepanidini",
