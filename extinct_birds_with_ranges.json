@@ -2681,18 +2681,30 @@
       "panel": "https://cdn.prod.website-files.com/6950eb029163bef776e18cfd/698f138a0ca512a683bc2df6_branta_hylobadistes.jpg"
     },
     "panel": {
-      "description": "",
-      "habitat_text": "",
-      "extinction_text": ""
+    "description": "<p>Die Hawaii Waldgans (Branta hylobadistes) auch Nēnē-nui genannt war eine grosse, überwiegend bodenbewohnende Gans, die auf den hawaiischen Inseln vorkam. Mit einem geschätzten Körpergewicht von etwa 3,2–3,5 kg war sie deutlich schwerer und kräftiger gebaut als die heute noch lebende Hawaiigans (Branta sandvicensis).</p><p>Charakteristisch waren ihre vergleichsweise kurzen Flügel, der reduzierte Schultergürtel, der schwach ausgeprägte Brustbeinkiel sowie die kräftigen Beckenknochen und Hintergliedmassen. Diese anatomischen Merkmale weisen auf eine ausgeprägte Anpassung an eine bodenbewohnende Lebensweise hin.</p><p>Die fossilen Flügelknochen zeigen allerdings eine aussergewöhnlich grosse individuelle Variabilität. Während einige Exemplare noch eine gewisse Flugfähigkeit besessen haben könnten, waren andere zweifellos flugunfähig. Die Art stellt damit möglicherweise eine evolutionäre Übergangsform zwischen flugfähigen und vollständig flugunfähigen Gänsen dar.</p><p>Die Hawaii Waldgans ernährte sich vermutlich überwiegend von pflanzlicher Nahrung, die sie am Boden und an niedrig wachsender Vegetation aufnahm. Ihre genaue Nahrungszusammensetzung, Gefiederfärbung und ihr Brutverhalten sind jedoch unbekannt.</p>",
+    "habitat_text": "<p>Die Art ist bislang sicher von der Insel Maui bekannt. Zahlreiche subfossile Überreste stammen aus Lavaröhren an den Südhängen des Haleakalā, darunter aus der Auwahi-Höhle auf etwa 1’145 m Höhe.</p><p>Im Gegensatz zur heutigen Hawaiigans, die auch offene und trockene Landschaften besiedelt, bewohnte die Art vermutlich bevorzugt bewaldete Lebensräume. Darauf bezieht sich auch ihr wissenschaftlicher Artname hylobadistes, der sinngemäss «Waldgänger» bedeutet.</p><p>Auf Oahu und Kauai wurden Überreste morphologisch ähnlicher Gänse entdeckt, die möglicherweise derselben Art oder nahe verwandten, eigenständigen Arten angehörten. Auch ein ehemaliges Vorkommen auf Molokai lässt sich nicht ausschliessen, ist bislang jedoch nicht fossil belegt.</p><p>Auf Maui lebte die Hawaii Waldgans neben der Hawaiigans sowie verschiedenen Arten der flugunfähigen Moa-Nalos. Wie sich diese pflanzenfressenden Entenvögel hinsichtlich ihrer Lebensräume und Nahrungsressourcen voneinander unterschieden, ist weitgehend unbekannt.</p>",
+    "extinction_text": "<p>Der genaue Zeitpunkt des Aussterbens ist unbekannt. Eine Radiokarbondatierung eines subfossilen Exemplars ergab ein Alter von etwa 1’000–1’100 Jahren.</p><p>Möglicherweise verschwand die Art im Zusammenhang mit den ökologischen Veränderungen nach der polynesischen Besiedlung Hawaiis. Die Bejagung, die Rodung einheimischer Wälder sowie die Einschleppung von Säugetieren wie der Pazifischen Ratte (Rattus exulans) könnten zu ihrem Aussterben beigetragen haben.</p><p>Aufgrund der stark eingeschränkten Flugfähigkeit dürfte die Hawaii Waldgans gegenüber solchen Veränderungen besonders empfindlich gewesen sein. Ein direkter Zusammenhang zwischen der menschlichen Besiedlung und ihrem Aussterben lässt sich anhand der bisherigen fossilen Nachweise jedoch nicht zweifelsfrei belegen. Die Art könnte auch bereits früher durch natürliche und ökologische Veränderungen ausgestorben sein.</p>"
     },
     "references": [
       {
-        "label": "Test BirdLife Schweiz",
-        "url": "https://www.birdlife.ch/"
+        "label": "Olson, S. L. & James, H. F. (1991). Descriptions of Thirty-Two New Species of Birds from the Hawaiian Islands: Part I. Non-Passeriformes. Ornithological Monographs, 45, 1–88.",
+        "url": "https://www.biologicaldiversity.org/campaigns/global_owl_project/descriptions/Fossil_owls/Genus%20Grallistrix%20Olson%20and%20James%201991.pdf"
+          },
+      {
+        "label": "Olson, S. L. & James, H. F. (1982). Prodromus of the Fossil Avifauna of the Hawaiian Islands. Smithsonian Contributions to Zoology, 365, 1–59.",
+        "url": "https://repository.si.edu/items/1cb31ebc-b99c-4e8b-b988-13863c9bde09"
+          },
+      {
+        "label": "Burney, D. A. et al. (2001). Fossil Evidence for a Diverse Biota from Kauaʻi and Its Transformation Since Human Arrival. Ecological Monographs, 71, 615–641.",
+        "url": "https://repository.si.edu/items/fb411c36-e179-4687-86ee-585329042f50"
+          },
+      {
+        "label": "Paxinos, E. E. et al. (2002). mtDNA from fossils reveals a radiation of Hawaiian geese recently derived from the Canada goose. PNAS, 99, 1399–1404.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC122202"
       },
       {
-        "label": "Test BirdLife Schweiz",
-        "url": "https://www.birdlife.ch/"
+        "label": "Harmon, K. C., Price, M. R. & Winter, K. B. (2026). The «regime shift extinctions» hypothesis and mass extinction of waterbirds in Hawaiʻi. Ecosphere, 17, e70445.",
+        "url": "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecs2.70445"
       }
     ],
     "taxonomy": {
