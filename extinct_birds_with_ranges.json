@@ -9031,18 +9031,24 @@
       "genus_key": "myadestes"
     },
     "ranges": {
-      "range_native": null,
+      "range_native": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Mya%C2%ADdestes-mya%C2%ADdestinus_nat.geojson",
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Mya%C2%ADdestes-mya%C2%ADdestinus_hypo.geojson",
       "passage": null,
       "breeding_spots": null,
       "find_spots": null,
       "last_observation": null
     },
     "range_popups": {
-      "range_native": null,
+      "range_native": {
+        "title": "Unbekanntes ursprüngliches Verbreitungsgebiet",
+        "text": "Beschrieb"
+      },
       "breeding_native": null,
-      "range_hypothetical": null,
+       "range_hypothetical":  {
+        "title": "Unbekanntes ursprüngliches Verbreitungsgebiet",
+        "text": "Beschrieb"
+      },
       "passage": null
     }
   },
@@ -9929,18 +9935,24 @@
       "genus_key": "myadestes"
     },
     "ranges": {
-      "range_native": null,
+      "range_native": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Mya%C2%ADdestes-lanai%C2%ADensis_nat.geojson",
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/%20Mya%C2%ADdestes-lanai%C2%ADensis_hypo.geojson",
       "passage": null,
       "breeding_spots": null,
       "find_spots": null,
       "last_observation": null
     },
     "range_popups": {
-      "range_native": null,
+      "range_native": {
+        "title": "Unbekanntes ursprüngliches Verbreitungsgebiet",
+        "text": "Beschrieb"
+      },
       "breeding_native": null,
-      "range_hypothetical": null,
+       "range_hypothetical":  {
+        "title": "Unbekanntes ursprüngliches Verbreitungsgebiet",
+        "text": "Beschrieb"
+      },
       "passage": null
     }
   },
@@ -13537,7 +13549,7 @@
     "ranges": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Oahu-vollflaechig.geojson",
       "passage": null,
       "breeding_spots": null,
       "find_spots": null,
@@ -13546,7 +13558,10 @@
     "range_popups": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+       "range_hypothetical":  {
+        "title": "Unbekanntes ursprüngliches Verbreitungsgebiet",
+        "text": "Beschrieb"
+      },
       "passage": null
     }
   },
