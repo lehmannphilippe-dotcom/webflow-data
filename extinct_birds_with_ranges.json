@@ -11675,7 +11675,7 @@
     "ranges": {
       "range_native": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Hemi%C2%ADgnathus-affinis-native.geojson",
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/%20Hemi%C2%ADgnathus%20affinis_hypo.geojson",
       "passage": null,
       "breeding_spots": null,
       "find_spots": null,
@@ -11687,7 +11687,10 @@
         "text": "Description"
       },
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical":{
+        "title": "Title",
+        "text": "Description"
+      },
       "passage": null
     }
   },
