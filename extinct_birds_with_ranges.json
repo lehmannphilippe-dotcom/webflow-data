@@ -9883,13 +9883,13 @@
     },
     "range_popups": {
       "range_native": {
-        "title": "Historisches Verbreitungsgebiet",
-        "text": "Beschreibung …"
+        "title": "Letztes bekanntes Verbreitungsgebiet",
+        "text": "Die dokumentierten Nachweise zwischen 1913 und 1918 beschränken sich auf die Wälder im Südwesten Lanais in Höhenlagen zwischen 600 und 800 m. Die Fläche stellt eine geografische Annäherung an das letzte bekannte Vorkommen dar."
       },
       "breeding_native": null,
       "range_hypothetical": {
-        "title": "Historisches Verbreitungsgebiet",
-        "text": "Beschreibung …"
+        "title": "Mögliches ursprüngliches Verbreitungsgebiet",
+        "text": "Die Fläche zeigt vereinfacht das mögliche ursprüngliche Verbreitungsgebiet des Lanai-Hakenschnabels (Dys­moro­drepanis munroi). Aufgrund der wenigen historischen Nachweise und fehlender Fossilfunde lässt sich die ursprüngliche Ausdehnung nicht zuverlässig rekonstruieren."
       },
       "passage": null
     }
