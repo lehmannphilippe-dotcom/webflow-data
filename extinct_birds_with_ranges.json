@@ -13558,13 +13558,13 @@
     },
     "range_popups": {
       "range_native": {
-        "title": "Unbekanntes ursprüngliches Verbreitungsgebiet",
-        "text": "Beschrieb"
+        "title": "Einziges historisch belegtes Vorkommen",
+        "text": "Die beiden einzigen bekannten Exemplare wurden am 14. Mai 1825 von Andrew Bloxam im Bereich des Nuʻuanu Valley gesammelt. Dies stellt zugleich den letzten gesicherten Nachweis der Art dar. Die Fläche zeigt vereinfacht das historische Fundgebiet."
       },
       "breeding_native": null,
        "range_hypothetical":  {
         "title": "Unbekanntes ursprüngliches Verbreitungsgebiet",
-        "text": "Beschrieb"
+        "text": "Die Oahu-Drossel (Mya­destes woah­ensis) bewohnte vermutlich mesische bis feuchte einheimische Wälder auf Oahu. Aufgrund der wenigen historischen Nachweise lassen sich weder die ursprüngliche Ausdehnung ihres Verbreitungsgebietes noch ihre Höhenverbreitung zuverlässig rekonstruieren."
       },
       "passage": null
     }
