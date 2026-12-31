@@ -13548,7 +13548,7 @@
       "genus_key": "myadestes"
     },
     "ranges": {
-      "range_native": null,
+      "range_native": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Mya%C2%ADdestes-woah%C2%ADensis_nat.geojson",
       "breeding_native": null,
       "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Oahu-vollflaechig.geojson",
       "passage": null,
@@ -13557,7 +13557,10 @@
       "last_observation": null
     },
     "range_popups": {
-      "range_native": null,
+      "range_native": {
+        "title": "Unbekanntes ursprüngliches Verbreitungsgebiet",
+        "text": "Beschrieb"
+      },
       "breeding_native": null,
        "range_hypothetical":  {
         "title": "Unbekanntes ursprüngliches Verbreitungsgebiet",
