@@ -9901,8 +9901,8 @@
     "ai_reference_type": "illustration",
     "last_seen": "1995",
     "location": {
-      "lat": 20.798875,
-      "lng": -156.88109
+      "lat": 20.827602,
+      "lng": -156.887595
     },
     "habitat": "Lanai, Molokai, Maui (Hawaii)",
     "images": {
@@ -9945,13 +9945,13 @@
     },
     "range_popups": {
       "range_native": {
-        "title": "Unbekanntes ursprüngliches Verbreitungsgebiet",
-        "text": "Beschrieb"
+        "title": "Letztes bekanntes Verbreitungsgebiet",
+        "text": "Die letzten Rückzugsgebiete lagen in den Bergwäldern von Lanai und Molokai. Auf Lanai verschwand die Art vermutlich um 1933–1934. Auf Molokai überlebte eine kleine Restpopulation in den weitgehend intakten Hochlandwäldern des Olokui-Plateaus, wo die Art 1980 letztmals eindeutig nachgewiesen wurde. Die dargestellten Flächen sind geografische Annäherungen."
       },
       "breeding_native": null,
        "range_hypothetical":  {
-        "title": "Unbekanntes ursprüngliches Verbreitungsgebiet",
-        "text": "Beschrieb"
+        "title": "Mögliches ursprüngliches Verbreitungsgebiet",
+        "text": "Die Flächen zeigen vereinfacht das vermutete ursprüngliche Verbreitungsgebiet der Lanai-Drossel (Mya­destes lanai­ensis) in Lanai, Molokai und Maui. Das Vorkommen auf Maui ist lediglich durch subfossile Funde belegt. Die ursprüngliche Ausdehnung lässt sich nur annähernd rekonstruieren."
       },
       "passage": null
     }
