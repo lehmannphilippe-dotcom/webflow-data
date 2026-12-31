@@ -1155,14 +1155,6 @@
       {
         "label": "Sara Citron, Aubrey Keirnan, Vera Weisbecker, Helen James, Andrew N Iwaniuk, Comparative Anatomy Supports the Evolution of Nocturnality in the Extinct Hawaiian Ibis Apteribis, Integrative and Comparative Biology, Volume 66, 2026, icaf159,",
         "url": "https://doi.org/10.1093/icb/icaf159"
-      },
-      {
-        "label": "Wikipedia. Maui-Nui-Ibisse. Deutsche Wikipedia.",
-        "url": "https://de.wikipedia.org/wiki/Maui-Nui-Ibisse"
-      },
-      {
-        "label": "Wikipedia. Apteribis. English Wikipedia.",
-        "url": "https://en.wikipedia.org/wiki/Apteribis"
       }
     ],
     "taxonomy": {
@@ -1174,7 +1166,7 @@
     "ranges": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Lanai-vollflaechig.geojson",
       "passage": null,
       "breeding_spots": null,
       "find_spots": null,
@@ -1183,7 +1175,10 @@
     "range_popups": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": {
+        "title": "Unbekanntes ursprüngliches Verbreitungsgebiet",
+        "text": "Der Lanai-Ibis (Apteribis sp.) ist bislang nur durch einen subfossilen Fund aus der Feather Cave bekannt, deren genaue geografische Lage nicht verifiziert werden konnte. Aufgrund der spärlichen Fossilfunde lassen sich weder das ursprüngliche Verbreitungsgebiet noch die bevorzugten Lebensräume zuverlässig rekonstruieren."
+      },
       "passage": null
     }
   },
