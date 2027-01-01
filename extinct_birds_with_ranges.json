@@ -1098,14 +1098,6 @@
       {
         "label": "Sara Citron, Aubrey Keirnan, Vera Weisbecker, Helen James, Andrew N Iwaniuk, Comparative Anatomy Supports the Evolution of Nocturnality in the Extinct Hawaiian Ibis Apteribis, Integrative and Comparative Biology, Volume 66, 2026, icaf159,",
         "url": "https://doi.org/10.1093/icb/icaf159"
-      },
-      {
-        "label": "Wikipedia. Maui-Nui-Ibisse. Deutsche Wikipedia.",
-        "url": "https://de.wikipedia.org/wiki/Maui-Nui-Ibisse"
-      },
-      {
-        "label": "Wikipedia. Apteribis. English Wikipedia.",
-        "url": "https://en.wikipedia.org/wiki/Apteribis"
       }
     ],
     "taxonomy": {
@@ -1117,7 +1109,7 @@
     "ranges": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Molokai-vollflaechig.geojson",
       "passage": null,
       "breeding_spots": null,
       "find_spots": null,
@@ -1126,7 +1118,10 @@
     "range_popups": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+       "range_hypothetical":  {
+        "title": "Unbekanntes ursprüngliches Verbreitungsgebiet",
+        "text": "Beschrieb"
+      },
       "passage": null
     }
   },
@@ -1602,7 +1597,7 @@
     "ranges": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Molokai-vollflaechig.geojson",
       "passage": null,
       "breeding_spots": null,
       "find_spots": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/grallistrix_geleches_find_spots.geojson",
@@ -1611,7 +1606,10 @@
     "range_popups": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+       "range_hypothetical":  {
+        "title": "Unbekanntes ursprüngliches Verbreitungsgebiet",
+        "text": "Beschrieb"
+      },
       "passage": null
     }
   },
@@ -1790,7 +1788,7 @@
     "ranges": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Oahu-Molokai-vollflaechig.geojson",
       "passage": null,
       "breeding_spots": null,
       "find_spots": null,
@@ -1799,7 +1797,10 @@
     "range_popups": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+       "range_hypothetical":  {
+        "title": "Unbekanntes ursprüngliches Verbreitungsgebiet",
+        "text": "Beschrieb"
+      },
       "passage": null
     }
   },
@@ -2176,7 +2177,7 @@
     "ranges": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Porzana%20menehune_hypo.geojson",
+      "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Molokai-vollflaechig.geojson",
       "passage": null,
       "breeding_spots": null,
       "find_spots": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/porzana_menehune_find_spots.geojson",
@@ -2186,7 +2187,7 @@
       "range_native": null,
       "breeding_native": null,
       "range_hypothetical": {
-        "title": "Vermutetes Verbreitungsgebiet",
+        "title": "Unbekanntes ursprüngliches Verbreitungsgebiet",
         "text": "Beschreibung …"
       },
       "passage": null
