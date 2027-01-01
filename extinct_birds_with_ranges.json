@@ -514,7 +514,7 @@
     "ranges": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Oahu-Maui-Molokai-vollflaechig.geojson",
       "passage": null,
       "breeding_spots": null,
       "find_spots": null,
@@ -523,7 +523,10 @@
     "range_popups": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+       "range_hypothetical":  {
+        "title": "Unbekanntes ursprüngliches Verbreitungsgebiet",
+        "text": "Beschrieb"
+      },
       "passage": null
     }
   },
@@ -565,7 +568,7 @@
     "ranges": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+      "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Kauai-vollflaechig.geojson",
       "passage": null,
       "breeding_spots": null,
       "find_spots": null,
@@ -574,7 +577,10 @@
     "range_popups": {
       "range_native": null,
       "breeding_native": null,
-      "range_hypothetical": null,
+       "range_hypothetical":  {
+        "title": "Unbekanntes ursprüngliches Verbreitungsgebiet",
+        "text": "Beschrieb"
+      },
       "passage": null
     }
   },
