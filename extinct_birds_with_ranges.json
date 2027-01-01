@@ -550,7 +550,7 @@
     },
     "panel": {
       "description": "<p>Über den Kegelschnabelfinken ist nur wenig bekannt, da bislang lediglich subfossiles Material in Form von Schnabel- und Kieferknochen gefunden wurde.</p><p>Wie für die gesamte Gattung Xestospiza charakteristisch, besass auch der Kegelschnabelfink einen kegelförmigen Schnabel mit nahezu gerade verlaufendem Oberkiefer. Diese besondere Schnabelform deutet auf eine eigenständige ökologische Spezialisierung innerhalb der hawaiischen Kleidervogel-Radiation hin.</p><p>Welche konkrete Funktion der Schnabel bei der Nahrungssuche erfüllte, lässt sich anhand der erhaltenen Knochen jedoch nicht sicher bestimmen. Vermutlich ernährte sich die Art von einer Mischung aus Wirbellosen, Früchten und anderen pflanzlichen Bestandteilen. Möglicherweise nutzte sie ihren kegelförmigen Schnabel, um Nahrung aus Früchten, Pflanzenmaterial oder unterschiedlichen Substraten herauszulösen. Direkte Nachweise für diese Ernährungsweise liegen allerdings nicht vor. Über die Gefiederfärbung und das Sozialverhalten des Kegelschnabelfinken ist nichts bekannt.</p><p>In fossilen Gewöllen der ebenfalls ausgestorbenen Kauai-Langbeineule (Grallistrix auceps) wurden mehrere Gelenkenden von Unterkiefern gefunden, die möglicherweise zum Kegelschnabelfinken gehören. Das Material ist jedoch zu fragmentarisch, um bestimmen zu können, ob die Überreste tatsächlich dieser Art oder einer anderen, bislang unbeschriebenen Art finkenähnlicher Kleidervögel zuzuordnen sind.</p>",
-      "habitat_text": "<p>Die Art war wahrscheinlich auf Kauai endemisch. Die einzigen bekannten Fossilfunde stammen aus den Makawehi-Dünen im Süden der Insel. Aufgrund des begrenzten Fundmaterials ist ihr ursprüngliches Verbreitungsgebiet unbekannt. Ebenso bleibt unklar, ob die Art vorwiegend trockene, tiefer gelegene Lebensräume oder feuchtere Waldgebiete nutzte.</p>",
+      "habitat_text": "<p>Die Art war wahrscheinlich auf Kauai endemisch. Die einzigen bekannten Fossilfunde stammen aus den Makawehi-Küstenformationen im Süden der Insel. Aufgrund des begrenzten Fundmaterials ist ihr ursprüngliches Verbreitungsgebiet unbekannt. Ebenso bleibt unklar, ob die Art vorwiegend trockene, tiefer gelegene Lebensräume oder feuchtere Waldgebiete nutzte.</p>",
       "extinction_text": "<p>Der genaue Zeitpunkt und die Ursachen des Aussterbens lassen sich heute nicht mehr sicher rekonstruieren. Wahrscheinlich überlebte die Art bis kurz vor oder möglicherweise noch bis nach der Ankunft der ersten polynesischen Siedler auf den Hawaii-Inseln. Ob ihr Verschwinden auf direkte oder indirekte menschliche Einwirkungen zurückzuführen ist oder ob natürliche ökologische Veränderungen zum Aussterben führten, lässt sich anhand der bislang bekannten Fossilfunde nicht eindeutig klären.</p>"
     },
     "references": [
@@ -579,7 +579,7 @@
       "breeding_native": null,
        "range_hypothetical":  {
         "title": "Unbekanntes ursprüngliches Verbreitungsgebiet",
-        "text": "Beschrieb"
+        "text": "Der Kegelschnabel-Fink (Xestospiza conica) war vermutlich auf Kauai endemisch. Aufgrund der wenigen Fossilfunde lässt sich weder das ursprüngliche Verbreitungsgebiet noch der bevorzugte Lebensraum zuverlässig rekonstruieren."
       },
       "passage": null
     }
