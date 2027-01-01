@@ -517,7 +517,7 @@
       "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Oahu-Maui-Molokai-vollflaechig.geojson",
       "passage": null,
       "breeding_spots": null,
-      "find_spots": null,
+      "find_spots": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/xestospiza_fastigialis_find_spots.geojson",
       "last_observation": null
     },
     "range_popups": {
@@ -571,7 +571,7 @@
       "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Kauai-vollflaechig.geojson",
       "passage": null,
       "breeding_spots": null,
-      "find_spots": null,
+      "find_spots": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/xestospiza_conica_find_spots.geojson",
       "last_observation": null
     },
     "range_popups": {
