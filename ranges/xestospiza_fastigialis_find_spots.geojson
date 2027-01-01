@@ -1,0 +1,136 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Barber’s Point",
+        "description": "In den Kalksteinsenken der ʻEwa Plain wurden unter anderem ein vollständiger Oberkiefer und drei Unterkiefer gefunden, die 1991 als Paratypen beschrieben wurden. Die Kartenposition zeigt das ungefähre Fundgebiet.",
+        "references": [
+          "James & Olson 1991, Ornithological Monographs 46, S. 55–59",
+          "Olson & James 1982, Smithsonian Contributions to Zoology 365",
+          "Smithsonian Institution, USNM PAL445799"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -158.1,
+          21.32
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Ulupaʻu Head",
+        "description": "Fossile Überreste stammen aus pleistozänen Seeablagerungen im Vulkankrater von Ulupaʻu Head auf der Mokapu-Halbinsel. Die Kartenposition zeigt das ungefähre Fundgebiet an der Ostküste des Kraters.",
+        "references": [
+          "James & Olson 1991, Ornithological Monographs 46, S. 55–59",
+          "James 1987, A Late Pleistocene Avifauna from the Island of Oahu, S. 221–230",
+          "Wentworth & Hoffmeister 1939, Geology of Ulupau Head, Oahu (Lage von Kiʻi Point)"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.7265,
+          21.456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Mōʻomomi Dunes",
+        "description": "Subfossile Knochen wurden in Kalksanddünen an der Nordwestküste Molokais nachgewiesen. Die Kartenposition zeigt das ungefähre Fundgebiet.",
+        "references": [
+          "James & Olson 1991, Ornithological Monographs 46, S. 55–59",
+          "Olson & James 1982, Smithsonian Contributions to Zoology 365",
+          "Paleobiology Database, Moomomi Dunes (regionale Fundstellenkoordinate)"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.1589,
+          21.1992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle ʻĪlio Point",
+        "description": "In Dünenablagerungen an der Nordwestspitze Molokais wurde unter anderem ein vollständiger Oberkiefer gefunden, der 1991 als Paratyp beschrieben wurde. Die Kartenposition zeigt das ungefähre Fundgebiet.",
+        "references": [
+          "James & Olson 1991, Ornithological Monographs 46, S. 55–59",
+          "Olson & James 1982, Smithsonian Contributions to Zoology 365 (S. 20–21 und Abb. 6, Lage der Dünen relativ zur ehemaligen Coast-Guard-Station)",
+          "LORAN Station Molokai, Standortkoordinate (geografische Annäherung)"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.2502,
+          21.223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Puʻu Naio Cave",
+        "description": "In einer Lavaröhre am Südwesthang des Haleakalā wurden auf rund 305 m Höhe ein vollständiger Oberkiefer mit Stirnbein, ein Unterkiefer und zwei weitere Schädelknochen gefunden.",
+        "references": [
+          "James & Olson 1991, Ornithological Monographs 46, S. 55–59",
+          "Olson & James 1991, Ornithological Monographs 45, S. 14–15 (Fundstellenbeschreibung und ungefähre Koordinaten)"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.4,
+          20.6167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Lua Lepo",
+        "description": "Fossile Überreste wurden in den Ablagerungen einer Lavaröhre am Südhang des Haleakalā auf rund 808 m Höhe nachgewiesen.",
+        "references": [
+          "James & Olson 1991, Ornithological Monographs 46, S. 55–59",
+          "Olson & James 1991, Ornithological Monographs 45, S. 14–15 (Fundstellenbeschreibung und ungefähre Koordinaten)"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.3333,
+          20.6333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Crystal Cave",
+        "description": "In einer Lavaröhre im Manawainui Gulch auf rund 183 m Höhe wurden zwei unvollständige Skelette gefunden. Eines davon wurde 1988 geborgen und bildete 1991 die Grundlage der wissenschaftlichen Erstbeschreibung.",
+        "references": [
+          "James & Olson 1991, Ornithological Monographs 46, S. 55–59",
+          "Olson & James 1991, Ornithological Monographs 45, S. 14–15 (Fundstellenbeschreibung und ungefähre Koordinaten)",
+          "Smithsonian Institution, USNM PAL445821"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.2333,
+          20.6333
+        ]
+      }
+    }
+  ]
+}

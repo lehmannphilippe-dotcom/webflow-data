@@ -1,0 +1,43 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Makawehi Dunes",
+        "description": "In den Küstendünen östlich von Poipu wurden 1976 zwei fossile Oberkiefer gefunden, die 1991 der wissenschaftlichen Erstbeschreibung der Art zugrunde lagen. Die Kartenposition zeigt das ungefähre Fundgebiet.",
+        "references": [
+          "James & Olson 1991, Ornithological Monographs 46, S. 53",
+          "Olson & James 1982, Smithsonian Contributions to Zoology 365, S. 22–24",
+          "Paulay & Starmer 2011, PLOS ONE 6(5), e19916 (Koordinate des Dünengebiets)"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -159.4342,
+          21.8808
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Makauwahi Cave",
+        "description": "Weitere fossile Überreste wurden in den holozänen Ablagerungen einer eingestürzten Kalksteinhöhle nahe der Südküste nachgewiesen. Die Art ist in der 2001 veröffentlichten Fundliste dokumentiert.",
+        "references": [
+          "Burney et al. 2001, Ecological Monographs 71(4), S. 628, Tabelle 2",
+          "James & Olson 2006, The Auk 123(2), S. 335–344, doi:10.1093/auk/123.2.335",
+          "Butler et al. 2014, Geophysical Research Letters, doi:10.1002/2014GL061232 (Fundstellenkoordinate)"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -159.4188,
+          21.8883
+        ]
+      }
+    }
+  ]
+}
