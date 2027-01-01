@@ -1549,8 +1549,8 @@
     "ai_reference_type": "fossil",
     "last_seen": "1500",
     "location": {
-      "lat": 21.140332,
-      "lng": -156.782892
+      "lat": 21.192893,
+      "lng": -157.204510
     },
     "habitat": "Molokai (Hawaii)",
     "images": {
@@ -1608,7 +1608,7 @@
       "breeding_native": null,
        "range_hypothetical":  {
         "title": "Unbekanntes ursprüngliches Verbreitungsgebiet",
-        "text": "Beschrieb"
+        "text": "Fossilfunde aus den Dünengebieten von Mōʻomomi und ʻĪlio Point deuten darauf hin, dass die Molokai-Langbeineule (Gralli­strix geleches) zumindest tiefer gelegene Dünenlandschaften besiedelte. Ob sie auch angrenzende Busch- und Waldgebiete nutzte, bleibt unklar. Ihr ursprüngliches Verbreitungsgebiet auf Molokai lässt sich durch das begrenzte fossile Material nicht zuverlässig rekonstruieren."
       },
       "passage": null
     }
