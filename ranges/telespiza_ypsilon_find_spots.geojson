@@ -4,26 +4,8 @@
     {
       "type": "Feature",
       "properties": {
-        "title": "Fossile Fundstelle ʻĪlio Point (Gewöllablagerungen)",
-        "description": "In einem Dünengebiet wurden fossile Schnabelknochen aus Gewöllablagerungen der Molokai-Langbeineule nachgewiesen. Zusammen mit der benachbarten Fundstelle wurden 131 Schnabelfragmente der Art identifiziert. Die Kartenposition ist angenähert.",
-        "references": [
-          "James & Olson 1991, Ornithological Monographs 46, S. 35",
-          "Olson & James 1982, Smithsonian Contributions to Zoology 365, S. 20–21, Abb. 6"
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -157.252,
-          21.2222
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "title": "Fossile Fundstelle ʻĪlio Point (Typusfund)",
-        "description": "In einer Dünenmulde wurden zahlreiche Schnabelknochen entdeckt, darunter ein vollständiger Oberkiefer, der 1976 gesammelt wurde und 1991 der wissenschaftlichen Erstbeschreibung zugrunde lag. Die Kartenposition ist angenähert.",
+        "title": "Fossile Fundstellen ʻĪlio Point",
+        "description": "An zwei Fundstellen in den Dünen wurden insgesamt 131 Schnabelfragmente der Art identifiziert, unter anderem in Gewöllablagerungen der Molokai-Langbeineule (Gralli­strix geleches). Ein 1976 gesammelter vollständiger Oberkiefer diente 1991 als Holotypus für die wissenschaftliche Erstbeschreibung. Der Kartenpunkt fasst beide Fundstellen zusammen.",
         "references": [
           "James & Olson 1991, Ornithological Monographs 46, S. 35",
           "Olson & James 1982, Smithsonian Contributions to Zoology 365, S. 20–21, Abb. 6",
@@ -33,8 +15,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -157.2457,
-          21.2187
+          -157.24885,
+          21.22045
         ]
       }
     },
