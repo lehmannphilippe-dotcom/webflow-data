@@ -1794,7 +1794,7 @@
       "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Oahu-Molokai-vollflaechig.geojson",
       "passage": null,
       "breeding_spots": null,
-      "find_spots": null,
+      "find_spots": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/corvus_viriosus_find_spots.geojson",
       "last_observation": null
     },
     "range_popups": {
@@ -2840,7 +2840,7 @@
       "range_hypothetical": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/Maui-Molokai-vollflaechig.geojson",
       "passage": null,
       "breeding_spots": null,
-      "find_spots": null,
+      "find_spots": "https://raw.githubusercontent.com/lehmannphilippe-dotcom/webflow-data/refs/heads/main/ranges/thambetochen_chauliodous_find_spots.geojson",
       "last_observation": null
     },
     "range_popups": {
