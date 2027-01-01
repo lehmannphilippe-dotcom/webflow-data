@@ -1,0 +1,94 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstellen Mōʻomomi-Dünen",
+        "description": "In den Küstendünen wurden zahlreiche Knochen der Maui-Nui-Moa-Nalo gefunden. Darunter befand sich ein nahezu vollständiges Skelett, das 1976 der wissenschaftlichen Erstbeschreibung zugrunde lag. Der Kartenpunkt fasst mehrere Fundstellen zusammen.",
+        "references": [
+          "Olson & Wetmore (1976): Preliminary diagnoses of two extraordinary new genera of birds from Pleistocene deposits in the Hawaiian Islands. Proceedings of the Biological Society of Washington 89, S. 252–256.",
+          "Olson & James (1982): Prodromus of the Fossil Avifauna of the Hawaiian Islands. Smithsonian Contributions to Zoology 365, S. 15–20, 34, Abb. 3.",
+          "Olson & James (1991): Descriptions of Thirty-Two New Species of Birds from the Hawaiian Islands: Part I. Non-Passeriformes. Ornithological Monographs 45, S. 14, 37–38."
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.1643,
+          21.1989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstellen ʻĪlio Point",
+        "description": "In mehreren Dünenablagerungen wurden zahlreiche Knochen der flugunfähigen Moa-Nalo entdeckt. Die Funde stammen aus küstennahen Lagen. Der Kartenpunkt fasst mehrere Fundstellen zusammen.",
+        "references": [
+          "Olson & James (1982): Prodromus of the Fossil Avifauna of the Hawaiian Islands. Smithsonian Contributions to Zoology 365, S. 20–21, 34, Abb. 6.",
+          "Olson & James (1991): Descriptions of Thirty-Two New Species of Birds from the Hawaiian Islands: Part I. Non-Passeriformes. Ornithological Monographs 45, S. 37–38."
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.24885,
+          21.22045
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Puʻu Naio Cave",
+        "description": "In einer Lavaröhre auf rund 305 m Höhe wurden zahlreiche Knochen sowie der Art zugerechnete fossile Kotreste gefunden. Darin nachgewiesene Farnsporen geben Hinweise auf ihre pflanzliche Ernährung. Die Kartenposition ist angenähert.",
+        "references": [
+          "Olson & James (1991): Descriptions of Thirty-Two New Species of Birds from the Hawaiian Islands: Part I. Non-Passeriformes. Ornithological Monographs 45, S. 15, 37–38.",
+          "James & Burney (1997): The diet and ecology of Hawaii’s extinct flightless waterfowl: evidence from coprolites. Biological Journal of the Linnean Society 62, S. 279–297."
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.4,
+          20.6167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Auwahi Cave",
+        "description": "In einer Lavaröhre auf rund 1’145 m Höhe wurden Knochen der Maui-Nui-Moa-Nalo gefunden. Sie war hier häufiger vertreten als die auf höhere Lagen spezialisierte Hochland-Moa-Nalo (Ptaiochen pau). Die Kartenposition ist angenähert.",
+        "references": [
+          "Olson & James (1991): Descriptions of Thirty-Two New Species of Birds from the Hawaiian Islands: Part I. Non-Passeriformes. Ornithological Monographs 45, S. 16, 39–42."
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.34,
+          20.64
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Puʻu Makua Cave",
+        "description": "In einer Lavaröhre auf rund 1’463 m Höhe wurden Knochen der Maui-Nui-Moa-Nalo entdeckt. Sie war an dieser Fundstelle deutlich seltener als die Hochland-Moa-Nalo (Ptaiochen pau). Die Kartenposition ist angenähert.",
+        "references": [
+          "Olson & James (1991): Descriptions of Thirty-Two New Species of Birds from the Hawaiian Islands: Part I. Non-Passeriformes. Ornithological Monographs 45, S. 16, 42."
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.35,
+          20.66667
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Barber’s Point",
+        "description": "1977 wurde in einer überfluteten Kalksteinhöhle ein gut erhaltenes Teilskelett mit Schädel, Unterkiefer und zahlreichen weiteren Knochen geborgen. Es diente 1991 als Holotypus für die wissenschaftliche Erstbeschreibung. Die Kartenposition zeigt das ungefähre Fundgebiet.",
+        "references": [
+          "James & Olson (1991): Descriptions of Thirty-Two New Species of Birds from the Hawaiian Islands: Part II. Passeriformes. Ornithological Monographs 46, S. 19–22.",
+          "Olson & James (1982): Prodromus of the Fossil Avifauna of the Hawaiian Islands. Smithsonian Contributions to Zoology 365, S. 25–26.",
+          "Smithsonian Institution, USNM PAL 386435, https://www.si.edu/object/nmnhpaleobiology_3368477"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -158.1,
+          21.32
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstellen Mōʻomomi-Dünen",
+        "description": "In mehreren Dünenablagerungen wurden Knochen zahlreicher Individuen gefunden, darunter Schädel- und Unterkieferteile. Der Kartenpunkt fasst die Fundstellen zusammen.",
+        "references": [
+          "James & Olson (1991): Descriptions of Thirty-Two New Species of Birds from the Hawaiian Islands: Part II. Passeriformes. Ornithological Monographs 46, S. 19–22.",
+          "Olson & James (1982): Prodromus of the Fossil Avifauna of the Hawaiian Islands. Smithsonian Contributions to Zoology 365, S. 18–20, 38, Abb. 3."
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.1643,
+          21.1989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstellen ʻĪlio Point",
+        "description": "In verschiedenen Dünenablagerungen wurden zahlreiche Krähenknochen entdeckt. 1980 fanden Forschende zudem grosse Teile eines zusammenhängenden Skeletts in verfestigtem Sand. Der Kartenpunkt fasst mehrere Fundstellen zusammen.",
+        "references": [
+          "James & Olson (1991): Descriptions of Thirty-Two New Species of Birds from the Hawaiian Islands: Part II. Passeriformes. Ornithological Monographs 46, S. 19–22.",
+          "Olson & James (1982): Prodromus of the Fossil Avifauna of the Hawaiian Islands. Smithsonian Contributions to Zoology 365, S. 20–21, 38, Abb. 6."
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.24885,
+          21.22045
+        ]
+      }
+    }
+  ]
+}
