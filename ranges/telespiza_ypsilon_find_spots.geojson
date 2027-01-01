@@ -1,0 +1,60 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle ʻĪlio Point (Gewöllablagerungen)",
+        "description": "In einem Dünengebiet wurden fossile Schnabelknochen aus Gewöllablagerungen der Molokai-Langbeineule nachgewiesen. Zusammen mit der benachbarten Fundstelle wurden 131 Schnabelfragmente der Art identifiziert. Die Kartenposition ist angenähert.",
+        "references": [
+          "James & Olson 1991, Ornithological Monographs 46, S. 35",
+          "Olson & James 1982, Smithsonian Contributions to Zoology 365, S. 20–21, Abb. 6"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.252,
+          21.2222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle ʻĪlio Point (Typusfund)",
+        "description": "In einer Dünenmulde wurden zahlreiche Schnabelknochen entdeckt, darunter ein vollständiger Oberkiefer, der 1976 gesammelt wurde und 1991 der wissenschaftlichen Erstbeschreibung zugrunde lag. Die Kartenposition ist angenähert.",
+        "references": [
+          "James & Olson 1991, Ornithological Monographs 46, S. 35",
+          "Olson & James 1982, Smithsonian Contributions to Zoology 365, S. 20–21, Abb. 6",
+          "Smithsonian Institution, USNM PAL253711"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.2457,
+          21.2187
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Puʻu Naio Cave",
+        "description": "In einer Lavaröhre am Südwesthang des Haleakalā auf rund 305 m Höhe wurden ein Oberkieferfragment und ein Teil des Unterkiefers gefunden. Die Funde zeigen, dass die Art auch ausserhalb sehr trockener Küstenlebensräume vorkam.",
+        "references": [
+          "James & Olson 1991, Ornithological Monographs 46, S. 35",
+          "Olson & James 1991, Ornithological Monographs 45, S. 15 (Fundstellenkoordinate)"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.4,
+          20.6167
+        ]
+      }
+    }
+  ]
+}

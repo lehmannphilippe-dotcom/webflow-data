@@ -1,0 +1,111 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Mōʻomomi-Dünen – Typusfund",
+        "description": "Joan Aidem entdeckte hier 1975 einen vollständigen rechten Laufknochen, der 1976 als Holotypus des Molokai-Ibisses diente. Weitere Knochen der Art stammen aus derselben Dünenmulde (Site 6). Die Kartenposition zeigt das ungefähre Fundgebiet.",
+        "references": [
+          "Olson & Wetmore (1976): Preliminary Diagnoses of Two Extraordinary New Genera of Birds from Pleistocene Deposits in the Hawaiian Islands. Proceedings of the Biological Society of Washington 89, S. 248–252.",
+          "Olson & James (1982): Prodromus of the Fossil Avifauna of the Hawaiian Islands. Smithsonian Contributions to Zoology 365, S. 19–20, Abb. 3.",
+          "Olson & James (1991): Descriptions of Thirty-Two New Species of Birds from the Hawaiian Islands: Part I. Non-Passeriformes. Ornithological Monographs 45, S. 23."
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.174,
+          21.2004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstellen Mōʻomomi-Dünen – hintere Dünen",
+        "description": "In offenen Sandflächen hinter dem dritten Dünenkamm wurden einzelne Knochen des Molokai-Ibisses gefunden (Sites 13 und 24). Die Kartenposition zeigt das ungefähre Fundgebiet.",
+        "references": [
+          "Olson & James (1982): Prodromus of the Fossil Avifauna of the Hawaiian Islands. Smithsonian Contributions to Zoology 365, S. 19, Abb. 3."
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.1725,
+          21.2002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstellen Mōʻomomi-Dünen – Kawaʻaloa West",
+        "description": "In einer rund 100 m langen Dünenmulde westlich der Kawaʻaloa Bay wurden zahlreiche Knochen des Molokai-Ibisses entdeckt (Sites 5, 10 und 11). Die Kartenposition zeigt das ungefähre Fundgebiet.",
+        "references": [
+          "Olson & James (1982): Prodromus of the Fossil Avifauna of the Hawaiian Islands. Smithsonian Contributions to Zoology 365, S. 19, Abb. 3."
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.1622,
+          21.1995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Mōʻomomi-Dünen – Kawaʻaloa Ost",
+        "description": "In einer ausgedehnten Sandfläche östlich der Kawaʻaloa Bay auf rund 30 m Höhe wurden Knochen des Molokai-Ibisses und weiterer ausgestorbener Vögel gefunden (Site 8). Die Kartenposition zeigt das ungefähre Fundgebiet.",
+        "references": [
+          "Olson & James (1982): Prodromus of the Fossil Avifauna of the Hawaiian Islands. Smithsonian Contributions to Zoology 365, S. 18, Abb. 3."
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.1485,
+          21.1957
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle ʻĪlio Point",
+        "description": "In den Dünen wurden über mehrere Jahre verstreute Knochen entdeckt, die wahrscheinlich von einem einzelnen Molokai-Ibis stammen. 1980 fanden Forschende zusammenliegende Becken-, Bein- und Flügelknochen (Site 16). Die Kartenposition zeigt das ungefähre Fundgebiet.",
+        "references": [
+          "Olson & James (1982): Prodromus of the Fossil Avifauna of the Hawaiian Islands. Smithsonian Contributions to Zoology 365, S. 20–21, Abb. 6.",
+          "Olson & James (1991): Descriptions of Thirty-Two New Species of Birds from the Hawaiian Islands: Part I. Non-Passeriformes. Ornithological Monographs 45, S. 23."
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.252,
+          21.2222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Fossile Fundstelle Kalaupapa – Kauhakō-Krater",
+        "description": "1974 wurde in einer Höhle im Krater auf der Kalaupapa-Halbinsel das Fragment eines Ellenknochens entdeckt. Die genaue Lage der Höhle ist nicht dokumentiert; die Kartenposition markiert den Krater.",
+        "references": [
+          "Olson & James (1982): Prodromus of the Fossil Avifauna of the Hawaiian Islands. Smithsonian Contributions to Zoology 365, S. 21.",
+          "Olson & James (1991): Descriptions of Thirty-Two New Species of Birds from the Hawaiian Islands: Part I. Non-Passeriformes. Ornithological Monographs 45, S. 23."
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.966,
+          21.188
+        ]
+      }
+    }
+  ]
+}
